@@ -1,0 +1,26 @@
+title: Articles & Musings
+author: PPonetwothree
+description: >-
+  Essays, notes and half-formed thoughts.
+url: "https://pponetwothree.github.io"
+baseurl: ""
+
+theme: minima
+github_username: PPonetwothree
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+permalink: /:year/:month/:title/
+show_excerpts: true
+
+header_pages:
+  - archive.md
+  - tags.md
+  - about.md
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
