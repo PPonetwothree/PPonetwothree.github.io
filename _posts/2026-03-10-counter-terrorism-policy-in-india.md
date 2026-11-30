@@ -57,6 +57,11 @@ From the mid-2000s, the **Indian Mujahideen** emerged as a home-grown jihadist n
 
 India's response to terrorism has been shaped by special laws that sit alongside, and often override, ordinary criminal law. That framework evolved substantially from the 1980s onwards, reflecting changes both in the threat and in public opinion about the balance between security and liberty.
 
+<figure>
+  <img src="{{ '/assets/img/ct-india/fig1-laws.svg' | relative_url }}" alt="Timeline of Indian counter-terrorism law: UAPA in force since 1967, TADA from 1985 to 1995, POTA from 2002 to 2004, and BNS section 113 from 2024, with key events including the 2001 Parliament attack, 26/11 in 2008 and the 2019 UAPA amendment">
+  <figcaption>Figure 1. India's counter-terrorism laws, 1967–2024. Author’s illustration.</figcaption>
+</figure>
+
 **TADA.** The Terrorist and Disruptive Activities (Prevention) Act of 1985 was India's first law to treat terrorism as a distinct category of crime. Enacted against the backdrop of Khalistani militancy in Punjab, it defined terrorism broadly to include not only attacks but also "disruptive activities" against the sovereignty and integrity of India. Its successor, TADA 1987, went further, making confessions to senior police officers admissible as evidence (s. 15). This was a stark departure from ordinary rules of evidence and created obvious scope for coerced confessions (Baxi, 2002).
 
 **POTA.** TADA lapsed in 1995 amid widespread criticism of its misuse. The Prevention of Terrorism Act (POTA) followed in 2002, largely in response to the attack on Parliament. It retained many of TADA's controversial features, including extended police custody and the admissibility of confessions. It was repealed in 2004 by the incoming United Progressive Alliance government, after sustained campaigning by civil liberties groups and opposition parties that documented its misuse against political opponents and religious minorities.

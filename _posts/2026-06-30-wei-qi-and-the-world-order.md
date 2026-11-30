@@ -13,6 +13,11 @@ In *On China*, Henry Kissinger tries to get inside the Chinese strategic mind by
 
 Chess is about total victory. The aim is checkmate: direct confrontation, the decisive clash, the enemy king cornered and the game over. Wei Qi works differently. Its aim is encirclement and positional advantage. You do not smash your opponent. You slowly build constraints around their stones until they discover they have no room left to breathe. It is a game of incremental gains and careful deliberation, and Kissinger argues that it mirrors China's long-term strategic patience.
 
+<figure>
+  <img src="{{ '/assets/img/wei-qi/fig1-boards.svg' | relative_url }}" alt="A chessboard with the black king trapped by converging white pieces, beside a Go board where black stones gradually encircle a group of white stones">
+  <figcaption>Figure 1. Chess seeks a decisive checkmate; Wei Qi seeks slow encirclement. Author’s illustration.</figcaption>
+</figure>
+
 ## A lens, not a law
 
 We should not fall into the trap of cultural essentialism, as if every Chinese diplomat were simply playing a two-thousand-year-old board game. Strategy is shaped by material needs and modern politics as much as by culture.
@@ -48,6 +53,11 @@ Mao Zedong unified the country by force. It was Deng Xiaoping's "Reform and Open
 In modern statecraft, the Wei Qi mindset shows up as the pursuit of *shi*: the momentum or potential of a situation, which a skilled strategist rides rather than fights. It means working with the flow of global trends instead of forcing a rigid plan.
 
 In territorial disputes, this takes the form of **salami slicing**. Indian strategists such as Bharat Karnad have described it as a series of tiny, incremental steps: a new airstrip here, a coast guard patrol there, a village built just inside contested territory. Each slice is too small to justify a war. Together they amount to a major strategic shift. By the time an adversary such as India or the United States notices that a slice is missing, China has moved on to the next one, often treating the previous gain as a legitimised bargaining chip.
+
+<figure>
+  <img src="{{ '/assets/img/wei-qi/fig2-salami.svg' | relative_url }}" alt="Five bars of increasing height labelled survey vessel, coast guard patrol, new outpost, airstrip and permanent presence, all below a dashed line marking the threshold for a military response, with an arrow showing their cumulative strategic effect">
+  <figcaption>Figure 2. Salami slicing: each step stays below the threshold of war, but together they shift the facts on the ground. Author’s illustration.</figcaption>
+</figure>
 
 ## The wolf warriors
 

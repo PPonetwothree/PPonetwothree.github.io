@@ -55,6 +55,11 @@ Two effects follow. The first is *narrative fragmentation*: competing visions of
 
 Trade, technology and finance are now openly used as tools of pressure. Tariffs met by counter-tariffs have become a routine opening move in negotiations. Technology embargoes cover semiconductors and defence systems. States that buy weapons from the "wrong" partners face penalties. And the playbook is not only American: Moscow uses oil, fertiliser and uranium supplies as geopolitical cards. The line between economic policy and national security has blurred, and overusing these tools risks fragmenting the global economy for good.
 
+<figure>
+  <img src="{{ '/assets/img/trump/fig1-shifts.svg' | relative_url }}" alt="Five pairs comparing the old liberal order with the emerging order: US primacy to asymmetric multipolarity, strong institutions to weakened ones, firm alliances to conditional ones, open trade to geo-economic statecraft, and liberal norms to normative pluralism">
+  <figcaption>Figure 1. From the liberal order to asymmetric multipolarity. Author’s illustration.</figcaption>
+</figure>
+
 ## The contours of the new order
 
 Putting these together, the emerging order has five defining features.

@@ -1,0 +1,33 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 260' width='900' height='260' font-family='Helvetica, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#5b6b7f'/></marker><marker id='b' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#c2410c'/></marker></defs>
+<text x='450.0' y='30' font-size='18' fill='#1f2937' text-anchor='middle' font-weight="bold">Hambantota: what actually happened</text>
+<line x1='60' y1='130' x2='840' y2='130' stroke='#374151' stroke-width='2'/>
+<circle cx='90' cy='130' r='8' fill='#1e3a5f'/>
+<text x='90' y='108' font-size='13' fill='#1e3a5f' text-anchor='middle' font-weight="bold">2007</text>
+<text x='90' y='160' font-size='12' fill='#1f2937' text-anchor='middle' font-weight="bold">Exim Bank loans</text>
+<text x='90' y='176' font-size='10' fill='#6b7280' text-anchor='middle'>Rajapaksa government</text>
+<circle cx='234' cy='130' r='8' fill='#1e3a5f'/>
+<text x='234' y='108' font-size='13' fill='#1e3a5f' text-anchor='middle' font-weight="bold">2010</text>
+<text x='234' y='160' font-size='12' fill='#1f2937' text-anchor='middle' font-weight="bold">Port opens</text>
+<text x='234' y='176' font-size='10' fill='#6b7280' text-anchor='middle'>little traffic</text>
+<circle cx='378' cy='130' r='8' fill='#6b7280'/>
+<text x='378' y='108' font-size='13' fill='#6b7280' text-anchor='middle' font-weight="bold">2015</text>
+<text x='378' y='160' font-size='12' fill='#1f2937' text-anchor='middle' font-weight="bold">Government changes</text>
+<text x='378' y='176' font-size='10' fill='#6b7280' text-anchor='middle'>Sirisena–Wickremesinghe</text>
+<circle cx='522' cy='130' r='8' fill='#c2410c'/>
+<text x='522' y='108' font-size='13' fill='#c2410c' text-anchor='middle' font-weight="bold">2017</text>
+<text x='522' y='160' font-size='12' fill='#1f2937' text-anchor='middle' font-weight="bold">99-year lease</text>
+<text x='522' y='176' font-size='10' fill='#6b7280' text-anchor='middle'>$1.12bn cash for ~70%</text>
+<circle cx='666' cy='130' r='8' fill='#c2410c'/>
+<text x='666' y='108' font-size='13' fill='#c2410c' text-anchor='middle' font-weight="bold">2022</text>
+<text x='666' y='160' font-size='12' fill='#1f2937' text-anchor='middle' font-weight="bold">Sri Lanka defaults</text>
+<text x='666' y='176' font-size='10' fill='#6b7280' text-anchor='middle'>broad economic collapse</text>
+<circle cx='810' cy='130' r='8' fill='#0f766e'/>
+<text x='810' y='108' font-size='13' fill='#0f766e' text-anchor='middle' font-weight="bold">2023</text>
+<text x='810' y='160' font-size='12' fill='#1f2937' text-anchor='middle' font-weight="bold">IMF programme</text>
+<text x='810' y='176' font-size='10' fill='#6b7280' text-anchor='middle'>then restructuring</text>
+<rect x='250' y='195' width='400' height='44' rx='8' fill='#fff7ed' stroke='#fdba74' stroke-width='1.5'/>
+<text x='450' y='214' font-size='11' fill='#9a3412' text-anchor='middle' font-weight="bold">Not a debt-for-equity swap: the port loans stayed on Sri Lanka's books.</text>
+<text x='450' y='230' font-size='11' fill='#9a3412' text-anchor='middle'>The default came five years later, driven mainly by other debts.</text>
+</svg>

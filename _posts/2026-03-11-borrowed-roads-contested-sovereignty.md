@@ -69,6 +69,11 @@ No case has shaped perceptions of BRI risk more than Hambantota. The port was bu
 
 The image of a small developing country handing strategic infrastructure to a great-power creditor became the defining picture of "debt trap diplomacy". The reality is more complicated.
 
+<figure>
+  <img src="{{ '/assets/img/bri/fig2-hambantota.svg' | relative_url }}" alt="Timeline of Hambantota: Exim Bank loans in 2007, the port opening in 2010, a change of government in 2015, the 99-year lease for 1.12 billion dollars in 2017, Sri Lanka's default in 2022 and an IMF programme in 2023">
+  <figcaption>Figure 1. Hambantota: what actually happened. Author’s illustration.</figcaption>
+</figure>
+
 - **It was a lease for cash, not a debt-for-equity swap.** Sri Lanka did not default in 2017. It sold equity to raise foreign currency, largely to shore up reserves and service other debts. The original Exim Bank loans for the port remained on Sri Lanka's books.
 - **Chinese lending was only part of the problem.** Sri Lanka's debt stress was driven mainly by its broader borrowing, especially international sovereign bonds issued at commercial rates. Chinese loans were not uniformly cheap: the first-phase Hambantota loan carried a fixed rate of 6.3 per cent, while later tranches were more concessional. But Chinese lenders held only a minority of Sri Lanka's external debt.
 - **The project's weakness was home-grown.** Its location owed much to Rajapaksa family politics, and China did not manufacture its commercial irrationality (Brautigam & Rithmire, 2021).
@@ -95,6 +100,11 @@ What do the three cases tell us about the debt trap debate?
 **First, the binary framing obscures more than it reveals.** Either China is a predatory trap-setter or it is a misunderstood development partner: neither fits the evidence. What the cases show is structured variation. The same initiative produces systematically different outcomes depending on the position and capacity of the recipient. Russia is not in a trap. Pakistan is in a complicated and partly self-inflicted fiscal bind. Sri Lanka lost long-term control of a port in circumstances that, whatever the parties intended, look a good deal like what the narrative predicts, even if the mechanism was different.
 
 **Second, agency matters as much as lending practice.** Across all three cases, domestic factors — governance quality, transparency, the strength of oversight institutions and the interests of domestic elites — shaped outcomes as much as Chinese lending did. Russia's state capacity and its alternatives, while they lasted, let it bargain hard. Pakistan's opaque, weakly scrutinised negotiations produced fiscally corrosive contracts. Sri Lanka's personalised, dynastic politics approved a project whose commercial logic was always doubtful. Malaysia offers a useful contrast: in 2019 the Mahathir government renegotiated the East Coast Rail Link and cut its cost by about a third, showing that recipients with political will can push back. None of this clears Beijing of questions about the transparency of its lending; the contract terms documented by Gelpern et al. (2023) remain troubling. But it suggests that governance reform within recipient states is at least as important a lever as external pressure on China.
+
+<figure>
+  <img src="{{ '/assets/img/bri/fig1-matrix.svg' | relative_url }}" alt="Two-by-two chart of debt exposure to Chinese lenders against state capacity, placing Sri Lanka and Pakistan in the high-risk quadrant, Malaysia in managed risk and Russia as a strategic user">
+  <figcaption>Figure 2. Where the "debt trap" bites: exposure versus capacity. Illustrative placement. Author’s illustration.</figcaption>
+</figure>
 
 **Third, China's own behaviour has changed.** Chinese overseas lending peaked around 2016 and has fallen sharply since. As borrowers ran into trouble, China became a large "rescue lender", extending emergency loans and currency swaps to distressed BRI partners (Horn et al., 2023). It has also, slowly and reluctantly, taken part in multilateral restructurings under the G20's Common Framework, as in Zambia, and alongside other creditors in Sri Lanka. This is not the behaviour of a lender eager to foreclose; it is the behaviour of one trying to avoid losses and reputational damage. Rescue lending, however, also deepens dependence, which is where the structural concern lies.
 

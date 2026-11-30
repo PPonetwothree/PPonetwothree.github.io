@@ -1,0 +1,30 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 820 520' width='820' height='520' font-family='Helvetica, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#5b6b7f'/></marker><marker id='b' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#c2410c'/></marker></defs>
+<text x='410.0' y='30' font-size='18' fill='#1f2937' text-anchor='middle' font-weight="bold">Where the 'debt trap' bites: exposure versus capacity</text>
+<rect x='140' y='70' width='310.0' height='185.0' rx='0' fill='#fff7ed'/>
+<rect x='450.0' y='70' width='310.0' height='185.0' rx='0' fill='#fefce8'/>
+<rect x='140' y='255.0' width='310.0' height='185.0' rx='0' fill='#f8fafc'/>
+<rect x='450.0' y='255.0' width='310.0' height='185.0' rx='0' fill='#ecfdf5'/>
+<line x1='140' y1='440' x2='770' y2='440' stroke='#374151' stroke-width='2' marker-end='url(#a)'/>
+<line x1='140' y1='440' x2='140' y2='60' stroke='#374151' stroke-width='2' marker-end='url(#a)'/>
+<text x='450.0' y='480' font-size='13' fill='#1f2937' text-anchor='middle' font-weight="bold">State capacity, governance and alternatives →</text>
+<text transform='rotate(-90 95 255.0)' x='95' y='255.0' font-size='13' fill='#1f2937' font-weight='bold' text-anchor='middle'>Debt exposure to Chinese lenders →</text>
+<text x='152' y='92' font-size='11' fill='#c2410c' text-anchor='start' font-weight="bold">HIGH RISK</text>
+<text x='748' y='92' font-size='11' fill='#a16207' text-anchor='end' font-weight="bold">MANAGED RISK</text>
+<text x='152' y='428' font-size='11' fill='#6b7280' text-anchor='start' font-weight="bold">LOW EXPOSURE, FRAGILE</text>
+<text x='748' y='428' font-size='11' fill='#0f766e' text-anchor='end' font-weight="bold">STRATEGIC USER</text>
+<circle cx='220' cy='150' r='9' fill='#c2410c'/>
+<text x='236' y='154' font-size='14' fill='#c2410c' text-anchor='start' font-weight="bold">Sri Lanka</text>
+<text x='236' y='170' font-size='10' fill='#6b7280' text-anchor='start'>port leased for cash; 2022 default</text>
+<circle cx='330' cy='200' r='9' fill='#b45309'/>
+<text x='346' y='204' font-size='14' fill='#b45309' text-anchor='start' font-weight="bold">Pakistan</text>
+<text x='346' y='220' font-size='10' fill='#6b7280' text-anchor='start'>CPEC power debts; rollovers</text>
+<circle cx='560' cy='215' r='9' fill='#a16207'/>
+<text x='576' y='219' font-size='14' fill='#a16207' text-anchor='start' font-weight="bold">Malaysia</text>
+<text x='576' y='235' font-size='10' fill='#6b7280' text-anchor='start'>renegotiated rail link, 2019</text>
+<circle cx='610' cy='370' r='9' fill='#0f766e'/>
+<text x='626' y='374' font-size='14' fill='#0f766e' text-anchor='start' font-weight="bold">Russia</text>
+<text x='626' y='390' font-size='10' fill='#6b7280' text-anchor='start'>equity and energy deals, not loans</text>
+<text x='410' y='505' font-size='11' fill='#6b7280' text-anchor='middle' font-style="italic">Illustrative placement. Risk depends less on Beijing's intent than on the borrower's capacity and options.</text>
+</svg>
