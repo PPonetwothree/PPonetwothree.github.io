@@ -90,10 +90,7 @@ Interceptor drones have more combat evidence behind them than any other next-gen
 
 Spain’s Indra unveiled DRIZZLE in September 2026 [[13]](#ref-13), [[14]](#ref-14). It is a family of autonomous interceptor drones that use EO and IR sensors for terminal guidance. Indra states a speed above 400 km/h and a range of about 80 km. The range extends to about 130 km when the interceptors are released from an expendable mothership drone. DRIZZLE was presented as a concept and radar guidance is planned for later phases.
 
-<figure>
-  <img src="{{ '/assets/img/future-of-cuas/fig5.jpg' | relative_url }}" alt="Indra DRIZZLE interceptor drone">
-  <figcaption>Figure 5. DRIZZLE interceptor by Indra. Source: Infodefensa.</figcaption>
-</figure>
+<p class="figure-link">Images of the DRIZZLE interceptor are available in <a href="https://www.indragroup.com/en/news/indra-unveils-drizzle-its-new-family-of-autonomous-effectors-to-counter-mass-drone-attacks">Indra’s announcement</a> [13].</p>
 
 The Ukrainian experience also shows the limits [[3]](#ref-3). Most interceptors are still flown manually. Operators report that radar cueing is the main bottleneck. The chase approach also breaks down against faster jet-powered attack drones. The next step is higher speed and autonomous terminal guidance. Programmes such as DRIZZLE are designed to provide both.
 
