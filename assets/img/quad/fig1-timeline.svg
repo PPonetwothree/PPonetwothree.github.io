@@ -1,0 +1,54 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1020 330' width='1020' height='330' font-family='Helvetica, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='510.0' y='30' font-size='18' fill='#1f2937' text-anchor='middle' font-weight="bold">The Quad's stop-start history</text>
+<rect x='318' y='154' width='134' height='22' rx='4' fill='#e5e7eb'/>
+<text x='385' y='169' font-size='11' fill='#6b7280' text-anchor='middle' font-style="italic">2009–2016: dormant</text>
+<line x1='50' y1='165' x2='318' y2='165' stroke='#374151' stroke-width='2'/>
+<line x1='452' y1='165' x2='985' y2='165' stroke='#374151' stroke-width='2'/>
+<line x1='100' y1='165' x2='100' y2='111' stroke='#1e3a5f' stroke-width='1.5'/>
+<circle cx='100' cy='165' r='6' fill='#1e3a5f'/>
+<text x='100' y='87' font-size='11' fill='#1e3a5f' text-anchor='middle' font-weight="bold">2004</text>
+<text x='100' y='101' font-size='11' fill='#1f2937' text-anchor='middle' font-weight="bold">Tsunami Core Group</text>
+<text x='100' y='114' font-size='10' fill='#4b5563' text-anchor='middle'>US, India, Japan, Australia</text>
+<line x1='200' y1='165' x2='200' y2='211' stroke='#1e3a5f' stroke-width='1.5'/>
+<circle cx='200' cy='165' r='6' fill='#1e3a5f'/>
+<text x='200' y='237' font-size='11' fill='#1e3a5f' text-anchor='middle' font-weight="bold">2007</text>
+<text x='200' y='251' font-size='11' fill='#1f2937' text-anchor='middle' font-weight="bold">First Quad meeting</text>
+<text x='200' y='264' font-size='10' fill='#4b5563' text-anchor='middle'>championed by Shinzo Abe</text>
+<line x1='300' y1='165' x2='300' y2='111' stroke='#9ca3af' stroke-width='1.5'/>
+<circle cx='300' cy='165' r='6' fill='#9ca3af'/>
+<text x='300' y='87' font-size='11' fill='#9ca3af' text-anchor='middle' font-weight="bold">2008</text>
+<text x='300' y='101' font-size='11' fill='#1f2937' text-anchor='middle' font-weight="bold">Australia steps back</text>
+<text x='300' y='114' font-size='10' fill='#4b5563' text-anchor='middle'>Rudd government</text>
+<line x1='470' y1='165' x2='470' y2='211' stroke='#0f766e' stroke-width='1.5'/>
+<circle cx='470' cy='165' r='6' fill='#0f766e'/>
+<text x='470' y='237' font-size='11' fill='#0f766e' text-anchor='middle' font-weight="bold">2017</text>
+<text x='470' y='251' font-size='11' fill='#1f2937' text-anchor='middle' font-weight="bold">Revival</text>
+<text x='470' y='264' font-size='10' fill='#4b5563' text-anchor='middle'>officials meet in Manila</text>
+<line x1='560' y1='165' x2='560' y2='111' stroke='#0f766e' stroke-width='1.5'/>
+<circle cx='560' cy='165' r='6' fill='#0f766e'/>
+<text x='560' y='87' font-size='11' fill='#0f766e' text-anchor='middle' font-weight="bold">2020</text>
+<text x='560' y='101' font-size='11' fill='#1f2937' text-anchor='middle' font-weight="bold">Malabar with all four</text>
+<text x='560' y='114' font-size='10' fill='#4b5563' text-anchor='middle'>Australia rejoins</text>
+<line x1='660' y1='165' x2='660' y2='211' stroke='#0f766e' stroke-width='1.5'/>
+<circle cx='660' cy='165' r='6' fill='#0f766e'/>
+<text x='660' y='237' font-size='11' fill='#0f766e' text-anchor='middle' font-weight="bold">2021</text>
+<text x='660' y='251' font-size='11' fill='#1f2937' text-anchor='middle' font-weight="bold">First leaders' summit</text>
+<text x='660' y='264' font-size='10' fill='#4b5563' text-anchor='middle'>virtual, March 2021</text>
+<line x1='760' y1='165' x2='760' y2='111' stroke='#0f766e' stroke-width='1.5'/>
+<circle cx='760' cy='165' r='6' fill='#0f766e'/>
+<text x='760' y='87' font-size='11' fill='#0f766e' text-anchor='middle' font-weight="bold">2022</text>
+<text x='760' y='101' font-size='11' fill='#1f2937' text-anchor='middle' font-weight="bold">IPMDA launched</text>
+<text x='760' y='114' font-size='10' fill='#4b5563' text-anchor='middle'>Tokyo summit</text>
+<line x1='850' y1='165' x2='850' y2='211' stroke='#0f766e' stroke-width='1.5'/>
+<circle cx='850' cy='165' r='6' fill='#0f766e'/>
+<text x='850' y='237' font-size='11' fill='#0f766e' text-anchor='middle' font-weight="bold">2024</text>
+<text x='850' y='251' font-size='11' fill='#1f2937' text-anchor='middle' font-weight="bold">Wilmington summit</text>
+<text x='850' y='264' font-size='10' fill='#4b5563' text-anchor='middle'>logistics, ports, ship observers</text>
+<line x1='940' y1='165' x2='940' y2='111' stroke='#c2410c' stroke-width='1.5'/>
+<circle cx='940' cy='165' r='6' fill='#c2410c'/>
+<text x='940' y='87' font-size='11' fill='#c2410c' text-anchor='middle' font-weight="bold">2025</text>
+<text x='940' y='101' font-size='11' fill='#1f2937' text-anchor='middle' font-weight="bold">Trump 2.0 &amp; strain</text>
+<text x='940' y='114' font-size='10' fill='#4b5563' text-anchor='middle'>US–India tariff dispute</text>
+<text x='510.0' y='318' font-size='11' fill='#4b5563' text-anchor='middle' font-style="italic">Each revival has depended on political will in four capitals; nothing institutional carries the Quad through a downturn.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 280' width='900' height='280' font-family='Helvetica, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#5b6b7f'/></marker><marker id='b' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#c2410c'/></marker></defs>
+<text x='450.0' y='30' font-size='18' fill='#1f2937' text-anchor='middle' font-weight="bold">How institutionalised is the Quad?</text>
+<defs><linearGradient id='g' x1='0' x2='1'><stop offset='0' stop-color='#dbeafe'/><stop offset='1' stop-color='#1e3a5f'/></linearGradient></defs>
+<rect x='80' y='138' width='740' height='24' rx='12' fill='url(#g)'/>
+<text x='80' y='190' font-size='12' fill='#4b5563' text-anchor='start' font-weight="bold">Informal</text>
+<text x='80' y='205' font-size='10' fill='#6b7280' text-anchor='start'>flexible, non-binding</text>
+<text x='820' y='190' font-size='12' fill='#4b5563' text-anchor='end' font-weight="bold">Formal</text>
+<text x='820' y='205' font-size='10' fill='#6b7280' text-anchor='end'>treaty, secretariat, binding duties</text>
+<circle cx='140' cy='150' r='9' fill='#fff' stroke='#c2410c' stroke-width='3'/>
+<line x1='140' y1='140' x2='140' y2='102' stroke='#c2410c' stroke-width='1.5'/>
+<text x='140' y='84' font-size='13' fill='#c2410c' text-anchor='middle' font-weight="bold">Quad today</text>
+<text x='140' y='98' font-size='10' fill='#4b5563' text-anchor='middle'>no treaty · no secretariat</text>
+<circle cx='330' cy='150' r='9' fill='#fff' stroke='#1f2937' stroke-width='3'/>
+<line x1='330' y1='140' x2='330' y2='102' stroke='#1f2937' stroke-width='1.5'/>
+<text x='330' y='84' font-size='13' fill='#1f2937' text-anchor='middle' font-weight="bold">ASEAN</text>
+<text x='330' y='98' font-size='10' fill='#4b5563' text-anchor='middle'>charter · secretariat · consensus</text>
+<circle cx='520' cy='150' r='9' fill='#fff' stroke='#1f2937' stroke-width='3'/>
+<line x1='520' y1='140' x2='520' y2='102' stroke='#1f2937' stroke-width='1.5'/>
+<text x='520' y='84' font-size='13' fill='#1f2937' text-anchor='middle' font-weight="bold">AUKUS</text>
+<text x='520' y='98' font-size='10' fill='#4b5563' text-anchor='middle'>treaty-backed tech &amp; submarines</text>
+<circle cx='760' cy='150' r='9' fill='#fff' stroke='#1f2937' stroke-width='3'/>
+<line x1='760' y1='140' x2='760' y2='102' stroke='#1f2937' stroke-width='1.5'/>
+<text x='760' y='84' font-size='13' fill='#1f2937' text-anchor='middle' font-weight="bold">NATO</text>
+<text x='760' y='98' font-size='10' fill='#4b5563' text-anchor='middle'>treaty · Article 5 · integrated command</text>
+<path d='M150,168 C200,225 300,225 352,172' fill='none' stroke='#c2410c' stroke-width='2' stroke-dasharray='6 4' marker-end='url(#b)'/>
+<text x='250' y='242' font-size='11' fill='#9a3412' text-anchor='middle' font-weight="bold">Proposed: move towards ASEAN-level structure, not NATO</text>
+<text x='250' y='257' font-size='10' fill='#9a3412' text-anchor='middle'>(lean secretariat, framework agreement, differentiated obligations)</text>
+</svg>
