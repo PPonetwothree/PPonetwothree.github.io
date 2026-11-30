@@ -15,6 +15,11 @@ When people imagine intelligence work, they often picture shadowy figures in bas
 
 The modern battlefield is also networked. Allies and partners routinely rely on each other's sensors, satellites and human sources, which makes information sharing not a convenience but a force multiplier (Jensen, Whyte & Cuomo, 2022). Yet trust is the currency of sharing. When it frays, allies can be left blind.
 
+<figure>
+  <img src="{{ '/assets/img/currency-of-trust/fig1-cycle.svg' | relative_url }}" alt="Diagram of the intelligence cycle: direction, collection, processing, analysis and dissemination around a centre labelled 'less uncertainty', with dashed links to allies and partners who share inputs in and receive intelligence out">
+  <figcaption>Figure 1. The intelligence cycle, and where sharing with allies enters it. Author’s illustration.</figcaption>
+</figure>
+
 This essay explores why intelligence collection, and the pathways that move intelligence between the actors who need it, are central to the outcomes of contemporary conflicts. It examines four cases that illuminate different strengths and pitfalls: Ukraine, the 7 October attack, counter-terrorism against the Islamic State, and India. It then turns to the architecture of alliances and the impact of new technology.
 
 ## Precision and strategic targeting: Ukraine and allied intelligence
@@ -54,6 +59,11 @@ In India, intelligence gathering and information sharing are central to managing
 India's experience with Pakistan-sponsored terrorism shows how directly intelligence shapes operational and strategic outcomes. Inputs from the Intelligence Bureau (IB), the Research and Analysis Wing (R&AW), military intelligence and state police have enabled the disruption of terror modules, the early detection of infiltration attempts across the Line of Control, and calibrated counter-terrorism operations in Jammu and Kashmir. The 2016 cross-border strikes, the 2019 Balakot air strike and, most recently, **Operation Sindoor** in May 2025 show a growing reliance on intelligence fusion — combining human intelligence, technical surveillance, drone and satellite imagery and real-time battlefield reporting — to carry out precise strikes while trying to limit civilian harm and the risk of escalation. They also show the limits: the damage done at Balakot remains disputed, a reminder that battle-damage assessment is itself an intelligence problem, and a contested one.
 
 Equally significant is sharing within India's federal structure. Reviews after the 2008 Mumbai attacks found that relevant intelligence had often existed but was not adequately shared or acted on in time, partly because of how agencies and the Centre–state relationship were organised. This led to reforms, including a strengthened Multi-Agency Centre (MAC) and the creation of NATGRID, a platform intended to give agencies secure access to government and private databases. NATGRID's slow progress, more than a decade from conception to operation, shows how hard such integration is in practice.
+
+<figure>
+  <img src="{{ '/assets/img/currency-of-trust/fig2-india.svg' | relative_url }}" alt="Simplified diagram of India's intelligence architecture: the IB, R&AW, NTRO, military intelligence and state police feed the Multi-Agency Centre, which links to NATGRID and the NSCS/JIC and supplies the NIA, NSG, state anti-terror squads and the armed forces, with external partners below">
+  <figcaption>Figure 2. How intelligence is meant to flow in India, simplified. Author’s illustration.</figcaption>
+</figure>
 
 Externally, India's intelligence cooperation with the United States, Israel, France and its Quad partners has expanded across counter-terrorism, cyber security and maritime domain awareness. This is especially important in the Indian Ocean, where surveillance and information sharing underpin deterrence against both state and non-state threats.
 

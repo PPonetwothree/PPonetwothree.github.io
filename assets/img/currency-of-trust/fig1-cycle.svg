@@ -1,0 +1,38 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450' width='800' height='450' font-family='Helvetica, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#5b6b7f'/></marker><marker id='b' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#c2410c'/></marker></defs>
+<text x='400.0' y='30' text-anchor='middle' font-size='18' font-weight='bold' fill='#1f2937'>The intelligence cycle, and where sharing enters it</text>
+<path d='M401.6,277.9 A140,140 0 0 1 356.2,340.3' fill='none' stroke='#5b6b7f' stroke-width='2' marker-end='url(#a)'/>
+<path d='M265.1,369.9 A140,140 0 0 1 191.7,346.1' fill='none' stroke='#5b6b7f' stroke-width='2' marker-end='url(#a)'/>
+<path d='M135.4,268.6 A140,140 0 0 1 135.4,191.4' fill='none' stroke='#5b6b7f' stroke-width='2' marker-end='url(#a)'/>
+<path d='M191.7,113.9 A140,140 0 0 1 265.1,90.1' fill='none' stroke='#5b6b7f' stroke-width='2' marker-end='url(#a)'/>
+<path d='M356.2,119.7 A140,140 0 0 1 401.6,182.1' fill='none' stroke='#5b6b7f' stroke-width='2' marker-end='url(#a)'/>
+<circle cx='270' cy='230' r='60' fill='#eef2f7' stroke='#cbd5e1'/>
+<text x='270' y='226' text-anchor='middle' font-size='14' font-weight='bold' fill='#1f2937'>Less</text><text x='270' y='244' text-anchor='middle' font-size='14' font-weight='bold' fill='#1f2937'>uncertainty</text>
+<rect x='328.0' y='205.0' width='164' height='50' rx='8' fill='#1e3a5f'/>
+<text x='410.0' y='226.0' text-anchor='middle' font-size='14' font-weight='bold' fill='#fff'>Direction</text>
+<text x='410.0' y='243.0' text-anchor='middle' font-size='10' fill='#dbe4ef'>what do leaders need?</text>
+<rect x='231.3' y='338.1' width='164' height='50' rx='8' fill='#1e3a5f'/>
+<text x='313.3' y='359.1' text-anchor='middle' font-size='14' font-weight='bold' fill='#fff'>Collection</text>
+<text x='313.3' y='376.1' text-anchor='middle' font-size='10' fill='#dbe4ef'>human · signals · imagery · open</text>
+<rect x='74.7' y='287.3' width='164' height='50' rx='8' fill='#1e3a5f'/>
+<text x='156.7' y='308.3' text-anchor='middle' font-size='14' font-weight='bold' fill='#fff'>Processing</text>
+<text x='156.7' y='325.3' text-anchor='middle' font-size='10' fill='#dbe4ef'>translate · decrypt · collate</text>
+<rect x='74.7' y='122.7' width='164' height='50' rx='8' fill='#1e3a5f'/>
+<text x='156.7' y='143.7' text-anchor='middle' font-size='14' font-weight='bold' fill='#fff'>Analysis</text>
+<text x='156.7' y='160.7' text-anchor='middle' font-size='10' fill='#dbe4ef'>judgement · bias checks</text>
+<rect x='231.3' y='71.9' width='164' height='50' rx='8' fill='#1e3a5f'/>
+<text x='313.3' y='92.9' text-anchor='middle' font-size='14' font-weight='bold' fill='#fff'>Dissemination</text>
+<text x='313.3' y='109.9' text-anchor='middle' font-size='10' fill='#dbe4ef'>to the right user, in time</text>
+<rect x='585' y='160' width='195' height='140' rx='10' fill='#fff7ed' stroke='#c2410c' stroke-dasharray='5 4'/>
+<text x='682.5' y='186' text-anchor='middle' font-size='14' font-weight='bold' fill='#9a3412'>Allies &amp; partners</text>
+<text x='682.5' y='212' text-anchor='middle' font-size='12' fill='#7c2d12'>their satellites &amp; sensors</text>
+<text x='682.5' y='232' text-anchor='middle' font-size='12' fill='#7c2d12'>their human sources</text>
+<text x='682.5' y='252' text-anchor='middle' font-size='12' fill='#7c2d12'>their analysis</text>
+<text x='682.5' y='284' text-anchor='middle' font-size='11' font-style='italic' fill='#9a3412'>flows only as far as trust allows</text>
+<path d='M395,97 C503,97 565,130 625,158' fill='none' stroke='#c2410c' stroke-width='2' stroke-dasharray='6 4' marker-end='url(#b)'/>
+<text x='483' y='87' font-size='11' fill='#9a3412'>we share out</text>
+<path d='M625,302 C565,330 503,363 397,363' fill='none' stroke='#c2410c' stroke-width='2' stroke-dasharray='6 4' marker-end='url(#b)'/>
+<text x='483' y='385' font-size='11' fill='#9a3412'>they share in</text>
+<text x='400.0' y='438' text-anchor='middle' font-size='12' fill='#4b5563'>Pause the sharing and the dashed links go dark: the cycle keeps turning, but on a narrower picture.</text>
+</svg>
