@@ -1,0 +1,59 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 480' width='900' height='480' font-family='Georgia, "Times New Roman", serif'>
+<rect width='100%' height='100%' fill='#f6f1e7'/>
+<rect x='10' y='10' width='880' height='460' fill='none' stroke='#1c1b19' stroke-width='1'/>
+<rect x='14' y='14' width='872' height='452' fill='none' stroke='#1c1b19' stroke-width='0.5'/>
+<rect x='40' y='36' width='4' height='40' fill='#c4402b'/>
+<text x='56' y='56' font-size='21' fill='#1c1b19' text-anchor='start'>Four members, different strengths</text>
+<text x='56' y='76' font-size='12.5' fill='#6b645a' text-anchor='start' font-style='italic'>What each member brings to disaster response: the case for coordination</text>
+<line x1='40' y1='94' x2='860' y2='94' stroke='#1c1b19' stroke-width='0.75'/>
+<rect x='822' y='410' width='34' height='34' fill='#c4402b'/>
+<rect x='825' y='413' width='28' height='28' fill='none' stroke='#f6f1e7' stroke-width='1'/>
+<text x='839' y='432' font-size='12' fill='#f6f1e7' text-anchor='middle' font-weight='bold'>AS</text>
+<text x='238.75' y='122' font-size='14' fill='#1c1b19' text-anchor='middle' font-weight='bold'>United States</text>
+<text x='416.25' y='122' font-size='14' fill='#1c1b19' text-anchor='middle' font-weight='bold'>Japan</text>
+<text x='593.75' y='122' font-size='14' fill='#1c1b19' text-anchor='middle' font-weight='bold'>India</text>
+<text x='771.25' y='122' font-size='14' fill='#1c1b19' text-anchor='middle' font-weight='bold'>Australia</text>
+<line x1='40' y1='134' x2='860' y2='134' stroke='#1c1b19' stroke-width='0.75'/>
+<text x='52' y='188' font-size='14' fill='#c4402b' text-anchor='start' font-weight='bold'>Reach</text>
+<rect x='158.0' y='150' width='161.5' height='72' fill='#fbf8f2' stroke='#cfc6b6' stroke-width='0.8'/>
+<text x='238.75' y='176' font-size='11.5' fill='#1c1b19' text-anchor='middle'>Global airlift and</text>
+<text x='238.75' y='192' font-size='11.5' fill='#1c1b19' text-anchor='middle'>sealift; Pacific bases</text>
+<rect x='335.5' y='150' width='161.5' height='72' fill='#fbf8f2' stroke='#cfc6b6' stroke-width='0.8'/>
+<text x='416.25' y='168' font-size='11.5' fill='#1c1b19' text-anchor='middle'>Ships and aircraft</text>
+<text x='416.25' y='184' font-size='11.5' fill='#1c1b19' text-anchor='middle'>within the western</text>
+<text x='416.25' y='200' font-size='11.5' fill='#1c1b19' text-anchor='middle'>Pacific</text>
+<rect x='513.0' y='150' width='161.5' height='72' fill='#fbf8f2' stroke='#cfc6b6' stroke-width='0.8'/>
+<text x='593.75' y='176' font-size='11.5' fill='#1c1b19' text-anchor='middle'>First responder across</text>
+<text x='593.75' y='192' font-size='11.5' fill='#1c1b19' text-anchor='middle'>the Indian Ocean</text>
+<rect x='690.5' y='150' width='161.5' height='72' fill='#fbf8f2' stroke='#cfc6b6' stroke-width='0.8'/>
+<text x='771.25' y='176' font-size='11.5' fill='#1c1b19' text-anchor='middle'>First responder in the</text>
+<text x='771.25' y='192' font-size='11.5' fill='#1c1b19' text-anchor='middle'>South Pacific</text>
+<text x='52' y='274' font-size='14' fill='#c4402b' text-anchor='start' font-weight='bold'>Specialism</text>
+<rect x='158.0' y='236' width='161.5' height='72' fill='#fbf8f2' stroke='#cfc6b6' stroke-width='0.8'/>
+<text x='238.75' y='262' font-size='11.5' fill='#1c1b19' text-anchor='middle'>Logistics at scale;</text>
+<text x='238.75' y='278' font-size='11.5' fill='#1c1b19' text-anchor='middle'>command and control</text>
+<rect x='335.5' y='236' width='161.5' height='72' fill='#fbf8f2' stroke='#cfc6b6' stroke-width='0.8'/>
+<text x='416.25' y='262' font-size='11.5' fill='#1c1b19' text-anchor='middle'>Earthquake and tsunami</text>
+<text x='416.25' y='278' font-size='11.5' fill='#1c1b19' text-anchor='middle'>expertise; early warning</text>
+<rect x='513.0' y='236' width='161.5' height='72' fill='#fbf8f2' stroke='#cfc6b6' stroke-width='0.8'/>
+<text x='593.75' y='262' font-size='11.5' fill='#1c1b19' text-anchor='middle'>Large disaster-response</text>
+<text x='593.75' y='278' font-size='11.5' fill='#1c1b19' text-anchor='middle'>force; naval relief</text>
+<rect x='690.5' y='236' width='161.5' height='72' fill='#fbf8f2' stroke='#cfc6b6' stroke-width='0.8'/>
+<text x='771.25' y='262' font-size='11.5' fill='#1c1b19' text-anchor='middle'>Pacific relationships;</text>
+<text x='771.25' y='278' font-size='11.5' fill='#1c1b19' text-anchor='middle'>regional airlift</text>
+<text x='52' y='360' font-size='14' fill='#c4402b' text-anchor='start' font-weight='bold'>Sensing</text>
+<rect x='158.0' y='322' width='161.5' height='72' fill='#fbf8f2' stroke='#cfc6b6' stroke-width='0.8'/>
+<text x='238.75' y='348' font-size='11.5' fill='#1c1b19' text-anchor='middle'>Satellites;</text>
+<text x='238.75' y='364' font-size='11.5' fill='#1c1b19' text-anchor='middle'>long-endurance drones</text>
+<rect x='335.5' y='322' width='161.5' height='72' fill='#fbf8f2' stroke='#cfc6b6' stroke-width='0.8'/>
+<text x='416.25' y='340' font-size='11.5' fill='#1c1b19' text-anchor='middle'>Satellites;</text>
+<text x='416.25' y='356' font-size='11.5' fill='#1c1b19' text-anchor='middle'>disaster-imaging</text>
+<text x='416.25' y='372' font-size='11.5' fill='#1c1b19' text-anchor='middle'>expertise</text>
+<rect x='513.0' y='322' width='161.5' height='72' fill='#fbf8f2' stroke='#cfc6b6' stroke-width='0.8'/>
+<text x='593.75' y='348' font-size='11.5' fill='#1c1b19' text-anchor='middle'>Satellites; growing</text>
+<text x='593.75' y='364' font-size='11.5' fill='#1c1b19' text-anchor='middle'>drone industry</text>
+<rect x='690.5' y='322' width='161.5' height='72' fill='#fbf8f2' stroke='#cfc6b6' stroke-width='0.8'/>
+<text x='771.25' y='348' font-size='11.5' fill='#1c1b19' text-anchor='middle'>Maritime surveillance</text>
+<text x='771.25' y='364' font-size='11.5' fill='#1c1b19' text-anchor='middle'>aircraft</text>
+<text x='40' y='450' font-size='10.5' fill='#6b645a' text-anchor='start' font-style='italic'>Author’s summary of publicly known national capabilities; indicative, not exhaustive.</text>
+</svg>

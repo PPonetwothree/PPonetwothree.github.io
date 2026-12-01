@@ -1,0 +1,29 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 540' width='900' height='540' font-family='Georgia, "Times New Roman", serif'>
+<rect width='100%' height='100%' fill='#f6f1e7'/>
+<rect x='10' y='10' width='880' height='520' fill='none' stroke='#1c1b19' stroke-width='1'/>
+<rect x='14' y='14' width='872' height='512' fill='none' stroke='#1c1b19' stroke-width='0.5'/>
+<rect x='40' y='36' width='4' height='40' fill='#c4402b'/>
+<text x='56' y='56' font-size='21' fill='#1c1b19' text-anchor='start'>What the camera sees from 100 metres</text>
+<text x='56' y='76' font-size='12.5' fill='#6b645a' text-anchor='start' font-style='italic'>Ground footprint of a 640×512 thermal camera (45° × 37° field of view), seen from above, to scale</text>
+<line x1='40' y1='94' x2='860' y2='94' stroke='#1c1b19' stroke-width='0.75'/>
+<rect x='822' y='470' width='34' height='34' fill='#c4402b'/>
+<rect x='825' y='473' width='28' height='28' fill='none' stroke='#f6f1e7' stroke-width='1'/>
+<text x='839' y='492' font-size='12' fill='#f6f1e7' text-anchor='middle' font-weight='bold'>AS</text>
+<circle cx='450' cy='440' r='6' fill='#1c1b19'/>
+<text x='404' y='444' font-size='11' fill='#6b645a' text-anchor='end' font-style='italic'>drone</text>
+<polygon points='424.3,419.5 475.7,419.5 475.7,460.5 424.3,460.5' fill='none' stroke='#1c1b19' stroke-width='1.2'/>
+<polygon points='413.4,370.3 486.6,370.3 474.9,427.2 425.1,427.2' fill='none' stroke='#c4402b' stroke-width='1.4'/>
+<polygon points='329.5,139.7 570.5,139.7 482.6,384.8 417.4,384.8' fill='none' stroke='#6b645a' stroke-width='1.2' stroke-dasharray='5 4'/>
+<text x='483.28' y='444.0' font-size='11.5' fill='#1c1b19' text-anchor='start'>90°: 83 × 66 m</text>
+<text x='494.44' y='396.6' font-size='11.5' fill='#c4402b' text-anchor='start' font-weight='bold'>60°: 21–112 m ahead</text>
+<text x='555.4' y='254.0' font-size='11.5' fill='#6b645a' text-anchor='start' font-style='italic'>30°: 89–484 m ahead</text>
+<line x1='80' y1='440' x2='80' y2='378.0' stroke='#1c1b19' stroke-width='1'/>
+<line x1='74' y1='440' x2='86' y2='440' stroke='#1c1b19' stroke-width='1'/>
+<line x1='74' y1='378.0' x2='86' y2='378.0' stroke='#1c1b19' stroke-width='1'/>
+<text x='92' y='413.0' font-size='11' fill='#1c1b19' text-anchor='start'>100 m</text>
+<text x='80' y='170' font-size='13' fill='#1c1b19' text-anchor='middle'>N</text>
+<line x1='80' y1='210' x2='80' y2='180' stroke='#1c1b19' stroke-width='1'/>
+<line x1='80' y1='180' x2='83.41903904187063' y2='187.23257713613648' stroke='#1c1b19' stroke-width='1'/>
+<line x1='80' y1='180' x2='76.58096095812937' y2='187.23257713613648' stroke='#1c1b19' stroke-width='1'/>
+<text x='40' y='510' font-size='10.5' fill='#6b645a' text-anchor='start' font-style='italic'>Author’s calculation; flat ground; camera pointing north. Depression angle measured below the horizon (90° = straight down).</text>
+</svg>

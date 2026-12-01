@@ -1,0 +1,72 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 470' width='900' height='470' font-family='"IBM Plex Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace'>
+<rect width='100%' height='100%' fill='#0b0b10'/>
+<defs><linearGradient id='inf' x1='0' x2='1' y1='0' y2='0'><stop offset='0' stop-color='#000004'/><stop offset='0.25' stop-color='#57106e'/><stop offset='0.5' stop-color='#bc3754'/><stop offset='0.75' stop-color='#f98e09'/><stop offset='1' stop-color='#fcffa4'/></linearGradient></defs>
+<path d='M14,36 V14 H36' fill='none' stroke='#f98e09' stroke-width='2'/>
+<path d='M886,36 V14 H864' fill='none' stroke='#f98e09' stroke-width='2'/>
+<path d='M14,434 V456 H36' fill='none' stroke='#f98e09' stroke-width='2'/>
+<path d='M886,434 V456 H864' fill='none' stroke='#f98e09' stroke-width='2'/>
+<rect x='36' y='30' width='828' height='3' fill='url(#inf)'/>
+<text x='36' y='58' font-size='11' fill='#f98e09' text-anchor='start' letter-spacing='2'>FIG 01 //</text>
+<text x='128' y='58' font-size='14' fill='#ece6da' text-anchor='start' font-weight='bold' letter-spacing='1'>RECALL BY SIZE ON SCREEN</text>
+<text x='36' y='78' font-size='11.5' fill='#9a93a8' text-anchor='start'>Share of people found (confidence 0.25), by size of the person in pixels: √(box width × height)</text>
+<circle cx='846' cy='56' r='4' fill='#d44842'/>
+<text x='838' y='60' font-size='10' fill='#9a93a8' text-anchor='end' letter-spacing='2'>REC</text>
+<line x1='90' y1='370.0' x2='830' y2='370.0' stroke='#262433' stroke-width='1'/>
+<text x='80' y='374.0' font-size='10.5' fill='#9a93a8' text-anchor='end'>0%</text>
+<line x1='90' y1='305.0' x2='830' y2='305.0' stroke='#262433' stroke-width='1'/>
+<text x='80' y='309.0' font-size='10.5' fill='#9a93a8' text-anchor='end'>25%</text>
+<line x1='90' y1='240.0' x2='830' y2='240.0' stroke='#262433' stroke-width='1'/>
+<text x='80' y='244.0' font-size='10.5' fill='#9a93a8' text-anchor='end'>50%</text>
+<line x1='90' y1='175.0' x2='830' y2='175.0' stroke='#262433' stroke-width='1'/>
+<text x='80' y='179.0' font-size='10.5' fill='#9a93a8' text-anchor='end'>75%</text>
+<line x1='90' y1='110.0' x2='830' y2='110.0' stroke='#262433' stroke-width='1'/>
+<text x='80' y='114.0' font-size='10.5' fill='#9a93a8' text-anchor='end'>100%</text>
+<rect x='104.0' y='156.36942675159236' width='38.857142857142854' height='213.63057324840764' fill='#f98e09'/>
+<rect x='145.85714285714286' y='370.0' width='38.857142857142854' height='1.5' fill='#9c2964'/>
+<text x='123.42857142857143' y='148.36942675159236' font-size='11' fill='#fcffa4' text-anchor='middle' font-weight='bold'>82%</text>
+<text x='165.28571428571428' y='362.0' font-size='10' fill='#9a93a8' text-anchor='middle'>0%</text>
+<text x='144.35714285714286' y='388' font-size='11' fill='#ece6da' text-anchor='middle'>&lt;10 px</text>
+<text x='144.35714285714286' y='403' font-size='9.5' fill='#9a93a8' text-anchor='middle'>n=157</text>
+<rect x='209.71428571428572' y='138.8888888888889' width='38.857142857142854' height='231.1111111111111' fill='#f98e09'/>
+<rect x='251.57142857142858' y='368.030303030303' width='38.857142857142854' height='1.9696969696969697' fill='#9c2964'/>
+<text x='229.14285714285714' y='130.8888888888889' font-size='11' fill='#fcffa4' text-anchor='middle' font-weight='bold'>89%</text>
+<text x='271.0' y='360.030303030303' font-size='10' fill='#9a93a8' text-anchor='middle'>1%</text>
+<text x='250.07142857142858' y='388' font-size='11' fill='#ece6da' text-anchor='middle'>10–12 px</text>
+<text x='250.07142857142858' y='403' font-size='9.5' fill='#9a93a8' text-anchor='middle'>n=396</text>
+<rect x='315.42857142857144' y='127.94612794612794' width='38.857142857142854' height='242.05387205387206' fill='#f98e09'/>
+<rect x='357.2857142857143' y='357.3063973063973' width='38.857142857142854' height='12.693602693602694' fill='#9c2964'/>
+<text x='334.8571428571429' y='119.94612794612794' font-size='11' fill='#fcffa4' text-anchor='middle' font-weight='bold'>93%</text>
+<text x='376.7142857142857' y='349.3063973063973' font-size='10' fill='#9a93a8' text-anchor='middle'>5%</text>
+<text x='355.7857142857143' y='388' font-size='11' fill='#ece6da' text-anchor='middle'>12–14 px</text>
+<text x='355.7857142857143' y='403' font-size='9.5' fill='#9a93a8' text-anchor='middle'>n=594</text>
+<rect x='421.1428571428571' y='131.73501577287067' width='38.857142857142854' height='238.26498422712933' fill='#f98e09'/>
+<rect x='462.99999999999994' y='355.64668769716087' width='38.857142857142854' height='14.353312302839116' fill='#9c2964'/>
+<text x='440.57142857142856' y='123.73501577287067' font-size='11' fill='#fcffa4' text-anchor='middle' font-weight='bold'>92%</text>
+<text x='482.4285714285714' y='347.64668769716087' font-size='10' fill='#9a93a8' text-anchor='middle'>6%</text>
+<text x='461.49999999999994' y='388' font-size='11' fill='#ece6da' text-anchor='middle'>14–17 px</text>
+<text x='461.49999999999994' y='403' font-size='9.5' fill='#9a93a8' text-anchor='middle'>n=634</text>
+<rect x='526.8571428571429' y='130.0' width='38.857142857142854' height='240.0' fill='#f98e09'/>
+<rect x='568.7142857142858' y='362.63157894736844' width='38.857142857142854' height='7.368421052631579' fill='#9c2964'/>
+<text x='546.2857142857143' y='122.0' font-size='11' fill='#fcffa4' text-anchor='middle' font-weight='bold'>92%</text>
+<text x='588.1428571428571' y='354.63157894736844' font-size='10' fill='#9a93a8' text-anchor='middle'>3%</text>
+<text x='567.2142857142858' y='388' font-size='11' fill='#ece6da' text-anchor='middle'>17–21 px</text>
+<text x='567.2142857142858' y='403' font-size='9.5' fill='#9a93a8' text-anchor='middle'>n=494</text>
+<rect x='632.5714285714286' y='133.45864661654136' width='38.857142857142854' height='236.54135338345864' fill='#f98e09'/>
+<rect x='674.4285714285714' y='360.22556390977445' width='38.857142857142854' height='9.774436090225564' fill='#9c2964'/>
+<text x='652.0' y='125.45864661654136' font-size='11' fill='#fcffa4' text-anchor='middle' font-weight='bold'>91%</text>
+<text x='693.8571428571429' y='352.22556390977445' font-size='10' fill='#9a93a8' text-anchor='middle'>4%</text>
+<text x='672.9285714285714' y='388' font-size='11' fill='#ece6da' text-anchor='middle'>21–26 px</text>
+<text x='672.9285714285714' y='403' font-size='9.5' fill='#9a93a8' text-anchor='middle'>n=266</text>
+<rect x='738.2857142857142' y='139.71428571428572' width='38.857142857142854' height='230.28571428571428' fill='#f98e09'/>
+<rect x='780.1428571428571' y='366.2857142857143' width='38.857142857142854' height='3.714285714285714' fill='#9c2964'/>
+<text x='757.7142857142857' y='131.71428571428572' font-size='11' fill='#fcffa4' text-anchor='middle' font-weight='bold'>89%</text>
+<text x='799.5714285714284' y='358.2857142857143' font-size='10' fill='#9a93a8' text-anchor='middle'>1%</text>
+<text x='778.6428571428571' y='388' font-size='11' fill='#ece6da' text-anchor='middle'>≥26 px</text>
+<text x='778.6428571428571' y='403' font-size='9.5' fill='#9a93a8' text-anchor='middle'>n=70</text>
+<line x1='90' y1='370' x2='830' y2='370' stroke='#9a93a8' stroke-width='1'/>
+<rect x='560' y='92' width='10' height='10' fill='#f98e09'/>
+<text x='576' y='101' font-size='10.5' fill='#ece6da' text-anchor='start'>fine-tuned</text>
+<rect x='670' y='92' width='10' height='10' fill='#9c2964'/>
+<text x='686' y='101' font-size='10.5' fill='#ece6da' text-anchor='start'>stock COCO model</text>
+<text x='36' y='442' font-size='10' fill='#9a93a8' text-anchor='start'>SRC: author’s evaluation, HIT-UAV test split, 2,611 people. A person is found if a detection overlaps their box with IoU ≥ 0.5.</text>
+</svg>

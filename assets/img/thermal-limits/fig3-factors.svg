@@ -1,0 +1,44 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 400' width='900' height='400' font-family='"IBM Plex Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace'>
+<rect width='100%' height='100%' fill='#0b0b10'/>
+<defs><linearGradient id='inf' x1='0' x2='1' y1='0' y2='0'><stop offset='0' stop-color='#000004'/><stop offset='0.25' stop-color='#57106e'/><stop offset='0.5' stop-color='#bc3754'/><stop offset='0.75' stop-color='#f98e09'/><stop offset='1' stop-color='#fcffa4'/></linearGradient></defs>
+<path d='M14,36 V14 H36' fill='none' stroke='#f98e09' stroke-width='2'/>
+<path d='M886,36 V14 H864' fill='none' stroke='#f98e09' stroke-width='2'/>
+<path d='M14,364 V386 H36' fill='none' stroke='#f98e09' stroke-width='2'/>
+<path d='M886,364 V386 H864' fill='none' stroke='#f98e09' stroke-width='2'/>
+<rect x='36' y='30' width='828' height='3' fill='url(#inf)'/>
+<text x='36' y='58' font-size='11' fill='#f98e09' text-anchor='start' letter-spacing='2'>FIG 03 //</text>
+<text x='128' y='58' font-size='14' fill='#ece6da' text-anchor='start' font-weight='bold' letter-spacing='1'>WHAT COSTS RECALL</text>
+<text x='36' y='78' font-size='11.5' fill='#9a93a8' text-anchor='start'>Recall for the hardest and easiest group of each factor, fine-tuned model, confidence 0.25</text>
+<circle cx='846' cy='56' r='4' fill='#d44842'/>
+<text x='838' y='60' font-size='10' fill='#9a93a8' text-anchor='end' letter-spacing='2'>REC</text>
+<line x1='330.0' y1='105' x2='330.0' y2='330' stroke='#262433' stroke-width='1'/>
+<text x='330.0' y='346' font-size='10.5' fill='#9a93a8' text-anchor='middle'>70%</text>
+<line x1='496.66666666666686' y1='105' x2='496.66666666666686' y2='330' stroke='#262433' stroke-width='1'/>
+<text x='496.66666666666686' y='346' font-size='10.5' fill='#9a93a8' text-anchor='middle'>80%</text>
+<line x1='663.3333333333335' y1='105' x2='663.3333333333335' y2='330' stroke='#262433' stroke-width='1'/>
+<text x='663.3333333333335' y='346' font-size='10.5' fill='#9a93a8' text-anchor='middle'>90%</text>
+<line x1='830.0000000000001' y1='105' x2='830.0000000000001' y2='330' stroke='#262433' stroke-width='1'/>
+<text x='830.0000000000001' y='346' font-size='10.5' fill='#9a93a8' text-anchor='middle'>100%</text>
+<text x='36' y='135' font-size='12' fill='#f98e09' text-anchor='start' font-weight='bold' letter-spacing='1'>HEAT CONTRAST</text>
+<text x='36' y='153' font-size='10.5' fill='#9a93a8' text-anchor='start'>gap 19 points</text>
+<line x1='406.2711864406781' y1='135' x2='727.324206596142' y2='135' stroke='#9a93a8' stroke-width='2'/>
+<circle cx='406.2711864406781' cy='135' r='7' fill='#9c2964' stroke='#0b0b10' stroke-width='1.5'/>
+<circle cx='727.324206596142' cy='135' r='7' fill='#fcffa4' stroke='#0b0b10' stroke-width='1.5'/>
+<text x='406.2711864406781' y='159' font-size='10' fill='#ece6da' text-anchor='middle'>low (&lt;20 grey levels): 75%</text>
+<text x='727.324206596142' y='121' font-size='10' fill='#fcffa4' text-anchor='middle'>high (≥80): 94%</text>
+<text x='36' y='207' font-size='12' fill='#f98e09' text-anchor='start' font-weight='bold' letter-spacing='1'>CROWDING</text>
+<text x='36' y='225' font-size='10.5' fill='#9a93a8' text-anchor='start'>gap 5 points</text>
+<line x1='650.2107873527589' y1='207' x2='726.4595858383435' y2='207' stroke='#9a93a8' stroke-width='2'/>
+<circle cx='650.2107873527589' cy='207' r='7' fill='#9c2964' stroke='#0b0b10' stroke-width='1.5'/>
+<circle cx='726.4595858383435' cy='207' r='7' fill='#fcffa4' stroke='#0b0b10' stroke-width='1.5'/>
+<text x='650.2107873527589' y='231' font-size='10' fill='#ece6da' text-anchor='middle'>neighbour within 2 body-lengths: 89%</text>
+<text x='726.4595858383435' y='193' font-size='10' fill='#fcffa4' text-anchor='middle'>alone: 94%</text>
+<text x='36' y='279' font-size='12' fill='#f98e09' text-anchor='start' font-weight='bold' letter-spacing='1'>SIZE</text>
+<text x='36' y='297' font-size='10.5' fill='#9a93a8' text-anchor='start'>gap 9 points</text>
+<line x1='532.7600849256902' y1='279' x2='688.7340396631353' y2='279' stroke='#9a93a8' stroke-width='2'/>
+<circle cx='532.7600849256902' cy='279' r='7' fill='#9c2964' stroke='#0b0b10' stroke-width='1.5'/>
+<circle cx='688.7340396631353' cy='279' r='7' fill='#fcffa4' stroke='#0b0b10' stroke-width='1.5'/>
+<text x='532.7600849256902' y='303' font-size='10' fill='#ece6da' text-anchor='middle'>&lt;10 px: 82%</text>
+<text x='688.7340396631353' y='265' font-size='10' fill='#fcffa4' text-anchor='middle'>≥10 px: 92%</text>
+<text x='36' y='372' font-size='10' fill='#9a93a8' text-anchor='start'>SRC: author’s analysis. Contrast: 90th-percentile brightness inside the box minus median of the surrounding area (8-bit image values).</text>
+</svg>
