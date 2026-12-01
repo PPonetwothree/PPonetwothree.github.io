@@ -56,7 +56,6 @@ permalink: /about/
 
 <hr class="w1-rainbow">
 
-<p>You are visitor number <span class="w1-counter">004217</span></p>
 <p><span class="w1-construction"><span>ALWAYS UNDER CONSTRUCTION</span></span></p>
 <p class="w1-small">Built from open sources. Views my own. Best viewed in 800&times;600.</p>
 
