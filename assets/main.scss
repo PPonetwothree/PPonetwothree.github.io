@@ -53,3 +53,20 @@ table { font-size: 0.9em; display: block; overflow-x: auto; }
   .ed-pull { font-size: 1.2rem; }
 }
 .post:has(.about-page) .post-header { display: none; }
+
+/* ---------- Homepage: About teaser ---------- */
+.ed-teaser {
+  font-family: "Inter", -apple-system, "Segoe UI", sans-serif;
+  color: #141414;
+  text-align: center;
+  border-top: 3px solid #141414;
+  border-bottom: 1px solid #141414;
+  padding: 1.6em 1em 1.5em;
+  margin: 2em 0 2.5em;
+}
+.ed-teaser .ed-kicker { color: #6b6560; margin: 0 0 .4em; }
+.ed-teaser-name { font-family: "Playfair Display", Georgia, serif; font-size: 3rem; font-weight: 700; line-height: 1; letter-spacing: -.02em; margin: 0; }
+.ed-teaser-dek { font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: 1.05rem; color: #6b6560; margin: .6em auto .9em; max-width: 30em; }
+.ed-teaser-body { font-size: .95rem; line-height: 1.65; max-width: 34em; margin: 0 auto 1.1em; }
+.ed-teaser-link { display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: #141414; text-decoration: none; border-bottom: 1px solid #8a1c2b; padding-bottom: 2px; }
+.ed-teaser-link:hover { color: #8a1c2b; text-decoration: none; }
