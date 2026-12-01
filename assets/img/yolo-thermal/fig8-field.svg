@@ -1,0 +1,40 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 420' width='900' height='420' font-family='Helvetica, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#5b6b7f'/></marker><marker id='b' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#c2410c'/></marker></defs>
+<text x='32' y='38' font-size='19' fill='#191919' text-anchor='start' font-weight="bold">From benchmark to field</text>
+<text x='32' y='60' font-size='13' fill='#666666' text-anchor='start'>What a good test score does and does not establish, and the work still needed before deployment</text>
+<rect x='32' y='85' width='270' height='300' rx='6' fill='#eef1f5'/>
+<text x='48' y='112' font-size='14' fill='#1e3a5f' text-anchor='start' font-weight="bold">Established by this study</text>
+<text x='48' y='145' font-size='13' fill='#1e3a5f' text-anchor='start' font-weight="bold">✓</text>
+<text x='68' y='145' font-size='12' fill='#191919' text-anchor='start'>Fine-tuning works: recall 3.5% → 91%</text>
+<text x='48' y='175' font-size='13' fill='#1e3a5f' text-anchor='start' font-weight="bold">✓</text>
+<text x='68' y='175' font-size='12' fill='#191919' text-anchor='start'>Holds at 120–130 m altitude</text>
+<text x='48' y='205' font-size='13' fill='#1e3a5f' text-anchor='start' font-weight="bold">✓</text>
+<text x='68' y='205' font-size='12' fill='#191919' text-anchor='start'>~45 ms per image on a 4-core CPU</text>
+<text x='48' y='235' font-size='13' fill='#1e3a5f' text-anchor='start' font-weight="bold">✓</text>
+<text x='68' y='235' font-size='12' fill='#191919' text-anchor='start'>Threshold trades misses for alarms</text>
+<text x='48' y='265' font-size='13' fill='#1e3a5f' text-anchor='start' font-weight="bold">✓</text>
+<text x='68' y='265' font-size='12' fill='#191919' text-anchor='start'>Small model: 2.6M parameters</text>
+<text x='48' y='320' font-size='12' fill='#666666' text-anchor='start'>On one dataset: one camera,</text>
+<text x='48' y='338' font-size='12' fill='#666666' text-anchor='start'>urban and campus scenes,</text>
+<text x='48' y='356' font-size='12' fill='#666666' text-anchor='start'>one country.</text>
+<text x='330' y='112' font-size='14' fill='#1e3a5f' text-anchor='start' font-weight="bold">Still required before operational use</text>
+<rect x='330' y='130' width='538' height='36' rx='4' fill='#ffffff' stroke='#c2c2c2' stroke-width='1.5'/>
+<text x='346' y='145' font-size='12' fill='#191919' text-anchor='start' font-weight="bold">1. Validate on own sensor and terrain</text>
+<text x='346' y='160' font-size='11' fill='#666666' text-anchor='start'>Floods, rubble, forest; label a few hundred local frames</text>
+<rect x='330' y='172' width='538' height='36' rx='4' fill='#ffffff' stroke='#c2c2c2' stroke-width='1.5'/>
+<text x='346' y='187' font-size='12' fill='#191919' text-anchor='start' font-weight="bold">2. Test across time of day</text>
+<text x='346' y='202' font-size='11' fill='#666666' text-anchor='start'>Sun-warmed surfaces cut thermal contrast</text>
+<rect x='330' y='214' width='538' height='36' rx='4' fill='#ffffff' stroke='#c2c2c2' stroke-width='1.5'/>
+<text x='346' y='229' font-size='12' fill='#191919' text-anchor='start' font-weight="bold">3. Set the threshold per mission phase</text>
+<text x='346' y='244' font-size='11' fill='#666666' text-anchor='start'>Low early in a search; record the choice</text>
+<rect x='330' y='256' width='538' height='36' rx='4' fill='#ffffff' stroke='#c2c2c2' stroke-width='1.5'/>
+<text x='346' y='271' font-size='12' fill='#191919' text-anchor='start' font-weight="bold">4. Geolocate detections</text>
+<text x='346' y='286' font-size='11' fill='#666666' text-anchor='start'>Fuse GPS, altitude, attitude and camera model</text>
+<rect x='330' y='298' width='538' height='36' rx='4' fill='#ffffff' stroke='#c2c2c2' stroke-width='1.5'/>
+<text x='346' y='313' font-size='12' fill='#191919' text-anchor='start' font-weight="bold">5. Benchmark on the edge device</text>
+<text x='346' y='328' font-size='11' fill='#666666' text-anchor='start'>Export to ONNX or TensorRT; measure live frame rate</text>
+<rect x='330' y='340' width='538' height='36' rx='4' fill='#ffffff' stroke='#c2c2c2' stroke-width='1.5'/>
+<text x='346' y='355' font-size='12' fill='#191919' text-anchor='start' font-weight="bold">6. Keep a human in the loop; protect data</text>
+<text x='346' y='370' font-size='11' fill='#666666' text-anchor='start'>"No detection" never means "no one there"</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 450' width='900' height='450' font-family='Helvetica, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#5b6b7f'/></marker><marker id='b' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#c2410c'/></marker></defs>
+<text x='32' y='38' font-size='19' fill='#191919' text-anchor='start' font-weight="bold">The confidence threshold is an operational choice</text>
+<text x='32' y='60' font-size='13' fill='#666666' text-anchor='start'>Fine-tuned model, people only, all altitudes. Lower thresholds find more people at the cost of more false alarms</text>
+<text x='40' y='90' font-size='14' fill='#191919' text-anchor='start' font-weight="bold">Recall and precision</text>
+<line x1='80' y1='360.0' x2='400' y2='360.0' stroke='#e7e7e7' stroke-width='1'/>
+<text x='70' y='364.0' font-size='11' fill='#666666' text-anchor='end'>50%</text>
+<line x1='80' y1='310.0' x2='400' y2='310.0' stroke='#e7e7e7' stroke-width='1'/>
+<text x='70' y='314.0' font-size='11' fill='#666666' text-anchor='end'>60%</text>
+<line x1='80' y1='260.0' x2='400' y2='260.0' stroke='#e7e7e7' stroke-width='1'/>
+<text x='70' y='264.0' font-size='11' fill='#666666' text-anchor='end'>70%</text>
+<line x1='80' y1='210.0' x2='400' y2='210.0' stroke='#e7e7e7' stroke-width='1'/>
+<text x='70' y='214.0' font-size='11' fill='#666666' text-anchor='end'>80%</text>
+<line x1='80' y1='160.0' x2='400' y2='160.0' stroke='#e7e7e7' stroke-width='1'/>
+<text x='70' y='164.0' font-size='11' fill='#666666' text-anchor='end'>90%</text>
+<line x1='80' y1='110.0' x2='400' y2='110.0' stroke='#e7e7e7' stroke-width='1'/>
+<text x='70' y='114.0' font-size='11' fill='#666666' text-anchor='end'>100%</text>
+<text x='80.0' y='380' font-size='11' fill='#666666' text-anchor='middle'>0.10</text>
+<text x='200.0' y='380' font-size='11' fill='#666666' text-anchor='middle'>0.25</text>
+<text x='320.0' y='380' font-size='11' fill='#666666' text-anchor='middle'>0.40</text>
+<text x='400.0' y='380' font-size='11' fill='#666666' text-anchor='middle'>0.50</text>
+<line x1='80' y1='360' x2='400' y2='360' stroke='#c2c2c2' stroke-width='1'/>
+<text x='240.0' y='400' font-size='12' fill='#666666' text-anchor='middle'>Confidence threshold</text>
+<polyline fill='none' stroke='#1e3a5f' stroke-width='2' points='80.0,143.0 200.0,155.0 320.0,177.0 400.0,213.5'/>
+<circle cx='80.0' cy='142.99999999999997' r='4.5' fill='#1e3a5f' stroke='#fff' stroke-width='2'/>
+<circle cx='200.0' cy='155.0' r='4.5' fill='#1e3a5f' stroke='#fff' stroke-width='2'/>
+<circle cx='320.0' cy='177.00000000000003' r='4.5' fill='#1e3a5f' stroke='#fff' stroke-width='2'/>
+<circle cx='400.0' cy='213.5' r='4.5' fill='#1e3a5f' stroke='#fff' stroke-width='2'/>
+<polyline fill='none' stroke='#6b7280' stroke-width='2' stroke-dasharray='6 4' points='80.0,304.0 200.0,230.5 320.0,182.0 400.0,153.0'/>
+<circle cx='80.0' cy='304.0' r='4.5' fill='#6b7280' stroke='#fff' stroke-width='2'/>
+<circle cx='200.0' cy='230.49999999999994' r='4.5' fill='#6b7280' stroke='#fff' stroke-width='2'/>
+<circle cx='320.0' cy='182.00000000000003' r='4.5' fill='#6b7280' stroke='#fff' stroke-width='2'/>
+<circle cx='400.0' cy='152.99999999999997' r='4.5' fill='#6b7280' stroke='#fff' stroke-width='2'/>
+<text x='88.0' y='132.99999999999997' font-size='12' fill='#191919' text-anchor='start' font-weight="bold">Recall</text>
+<text x='88.0' y='328.0' font-size='12' fill='#191919' text-anchor='start' font-weight="bold">Precision</text>
+<text x='400.0' y='233.5' font-size='11' fill='#191919' text-anchor='middle'>79.3%</text>
+<text x='400.0' y='142.99999999999997' font-size='11' fill='#191919' text-anchor='middle'>91.4%</text>
+<text x='80.0' y='132.99999999999997' font-size='11' fill='#191919' text-anchor='end'>93.4%</text>
+<text x='90.0' y='308.0' font-size='11' fill='#191919' text-anchor='start'>61.2%</text>
+<text x='490' y='90' font-size='14' fill='#191919' text-anchor='start' font-weight="bold">People missed and false alarms (of 2,611 people)</text>
+<line x1='520' y1='360.0' x2='870' y2='360.0' stroke='#e7e7e7' stroke-width='1'/>
+<text x='512' y='364.0' font-size='11' fill='#666666' text-anchor='end'>0</text>
+<line x1='520' y1='297.5' x2='870' y2='297.5' stroke='#e7e7e7' stroke-width='1'/>
+<text x='512' y='301.5' font-size='11' fill='#666666' text-anchor='end'>400</text>
+<line x1='520' y1='235.0' x2='870' y2='235.0' stroke='#e7e7e7' stroke-width='1'/>
+<text x='512' y='239.0' font-size='11' fill='#666666' text-anchor='end'>800</text>
+<line x1='520' y1='172.5' x2='870' y2='172.5' stroke='#e7e7e7' stroke-width='1'/>
+<text x='512' y='176.5' font-size='11' fill='#666666' text-anchor='end'>1,200</text>
+<line x1='520' y1='110.0' x2='870' y2='110.0' stroke='#e7e7e7' stroke-width='1'/>
+<text x='512' y='114.0' font-size='11' fill='#666666' text-anchor='end'>1,600</text>
+<path d='M538,360 V336.96875 Q538,332.96875 542,332.96875 H566 Q570,332.96875 570,336.96875 V360 Z' fill='#1e3a5f'/>
+<path d='M572,360 V122.4375 Q572,118.4375 576,118.4375 H600 Q604,118.4375 604,122.4375 V360 Z' fill='#9aa3ad'/>
+<text x='554' y='326.96875' font-size='11' fill='#191919' text-anchor='middle'>173</text>
+<text x='588' y='112.4375' font-size='11' fill='#191919' text-anchor='middle'>1,546</text>
+<text x='571' y='380' font-size='11' fill='#666666' text-anchor='middle'>0.10</text>
+<path d='M623,360 V327.125 Q623,323.125 627,323.125 H651 Q655,323.125 655,327.125 V360 Z' fill='#1e3a5f'/>
+<path d='M657,360 V246.34375 Q657,242.34375 661,242.34375 H685 Q689,242.34375 689,246.34375 V360 Z' fill='#9aa3ad'/>
+<text x='639' y='317.125' font-size='11' fill='#191919' text-anchor='middle'>236</text>
+<text x='673' y='236.34375' font-size='11' fill='#191919' text-anchor='middle'>753</text>
+<text x='656' y='380' font-size='11' fill='#666666' text-anchor='middle'>0.25</text>
+<path d='M708,360 V309.46875 Q708,305.46875 712,305.46875 H736 Q740,305.46875 740,309.46875 V360 Z' fill='#1e3a5f'/>
+<path d='M742,360 V304.46875 Q742,300.46875 746,300.46875 H770 Q774,300.46875 774,304.46875 V360 Z' fill='#9aa3ad'/>
+<text x='724' y='299.46875' font-size='11' fill='#191919' text-anchor='middle'>349</text>
+<text x='758' y='294.46875' font-size='11' fill='#191919' text-anchor='middle'>381</text>
+<text x='741' y='380' font-size='11' fill='#666666' text-anchor='middle'>0.40</text>
+<path d='M793,360 V279.625 Q793,275.625 797,275.625 H821 Q825,275.625 825,279.625 V360 Z' fill='#1e3a5f'/>
+<path d='M827,360 V333.375 Q827,329.375 831,329.375 H855 Q859,329.375 859,333.375 V360 Z' fill='#9aa3ad'/>
+<text x='809' y='269.625' font-size='11' fill='#191919' text-anchor='middle'>540</text>
+<text x='843' y='323.375' font-size='11' fill='#191919' text-anchor='middle'>196</text>
+<text x='826' y='380' font-size='11' fill='#666666' text-anchor='middle'>0.50</text>
+<line x1='520' y1='360' x2='870' y2='360' stroke='#c2c2c2' stroke-width='1'/>
+<text x='695.0' y='400' font-size='12' fill='#666666' text-anchor='middle'>Confidence threshold</text>
+<rect x='670' y='108' width='12' height='12' rx='3' fill='#1e3a5f'/>
+<text x='688' y='118' font-size='12' fill='#666666' text-anchor='start'>Missed</text>
+<rect x='741.2' y='108' width='12' height='12' rx='3' fill='#9aa3ad'/>
+<text x='759.2' y='118' font-size='12' fill='#666666' text-anchor='start'>False alarms</text>
+<text x='32' y='434' font-size='11' fill='#666666' text-anchor='start'>Source: author's evaluation on the HIT-UAV test split (579 images). Matching at IoU ≥ 0.5, one detection per person, in order of confidence.</text>
+</svg>

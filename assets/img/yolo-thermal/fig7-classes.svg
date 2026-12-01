@@ -1,0 +1,46 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 380' width='900' height='380' font-family='Helvetica, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#5b6b7f'/></marker><marker id='b' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#c2410c'/></marker></defs>
+<text x='32' y='38' font-size='19' fill='#191919' text-anchor='start' font-weight="bold">Detection accuracy by class</text>
+<text x='32' y='60' font-size='13' fill='#666666' text-anchor='start'>Fine-tuned model on the test set. AP50 rewards finding the object; AP50-95 also rewards drawing a tight box</text>
+<line x1='220' y1='95' x2='220' y2='325' stroke='#e7e7e7' stroke-width='1'/>
+<text x='220' y='342' font-size='11' fill='#666666' text-anchor='middle'>0.00</text>
+<line x1='360.0' y1='95' x2='360.0' y2='325' stroke='#e7e7e7' stroke-width='1'/>
+<text x='360.0' y='342' font-size='11' fill='#666666' text-anchor='middle'>0.25</text>
+<line x1='500.0' y1='95' x2='500.0' y2='325' stroke='#e7e7e7' stroke-width='1'/>
+<text x='500.0' y='342' font-size='11' fill='#666666' text-anchor='middle'>0.50</text>
+<line x1='640.0' y1='95' x2='640.0' y2='325' stroke='#e7e7e7' stroke-width='1'/>
+<text x='640.0' y='342' font-size='11' fill='#666666' text-anchor='middle'>0.75</text>
+<line x1='780.0' y1='95' x2='780.0' y2='325' stroke='#e7e7e7' stroke-width='1'/>
+<text x='780.0' y='342' font-size='11' fill='#666666' text-anchor='middle'>1.00</text>
+<text x='208' y='120' font-size='13' fill='#191919' text-anchor='end' font-weight="bold">Person</text>
+<text x='208' y='136' font-size='11' fill='#666666' text-anchor='end'>2,611 in test set</text>
+<path d='M220,104 H720.56 Q724.56,104 724.56,108 V120 Q724.56,124 720.56,124 H220 Z' fill='#1e3a5f'/>
+<path d='M220,126 H474.16 Q478.16,126 478.16,130 V142 Q478.16,146 474.16,146 H220 Z' fill='#9aa3ad'/>
+<text x='730.56' y='119' font-size='11' fill='#191919' text-anchor='start'>0.901</text>
+<text x='484.16' y='141' font-size='11' fill='#191919' text-anchor='start'>0.461</text>
+<text x='208' y='176' font-size='13' fill='#191919' text-anchor='end' font-weight="bold">Car</text>
+<text x='208' y='192' font-size='11' fill='#666666' text-anchor='end'>1,339 in test set</text>
+<path d='M220,160 H758.0799999999999 Q762.0799999999999,160 762.0799999999999,164 V176 Q762.0799999999999,180 758.0799999999999,180 H220 Z' fill='#1e3a5f'/>
+<path d='M220,182 H613.5999999999999 Q617.5999999999999,182 617.5999999999999,186 V198 Q617.5999999999999,202 613.5999999999999,202 H220 Z' fill='#9aa3ad'/>
+<text x='768.0799999999999' y='175' font-size='11' fill='#191919' text-anchor='start'>0.968</text>
+<text x='623.5999999999999' y='197' font-size='11' fill='#191919' text-anchor='start'>0.710</text>
+<text x='208' y='232' font-size='13' fill='#191919' text-anchor='end' font-weight="bold">Bicycle</text>
+<text x='208' y='248' font-size='11' fill='#666666' text-anchor='end'>796 in test set</text>
+<path d='M220,216 H723.36 Q727.36,216 727.36,220 V232 Q727.36,236 723.36,236 H220 Z' fill='#1e3a5f'/>
+<path d='M220,238 H527.36 Q531.36,238 531.36,242 V254 Q531.36,258 527.36,258 H220 Z' fill='#9aa3ad'/>
+<text x='733.36' y='231' font-size='11' fill='#191919' text-anchor='start'>0.906</text>
+<text x='537.36' y='253' font-size='11' fill='#191919' text-anchor='start'>0.556</text>
+<text x='208' y='288' font-size='13' fill='#191919' text-anchor='end' font-weight="bold">Other vehicle</text>
+<text x='208' y='304' font-size='11' fill='#666666' text-anchor='end'>34 in test set</text>
+<path d='M220,272 H610.8 Q614.8,272 614.8,276 V288 Q614.8,292 610.8,292 H220 Z' fill='#1e3a5f'/>
+<path d='M220,294 H497.68 Q501.68,294 501.68,298 V310 Q501.68,314 497.68,314 H220 Z' fill='#9aa3ad'/>
+<text x='620.8' y='287' font-size='11' fill='#191919' text-anchor='start'>0.705</text>
+<text x='507.68' y='309' font-size='11' fill='#191919' text-anchor='start'>0.503</text>
+<line x1='220' y1='95' x2='220' y2='325' stroke='#c2c2c2' stroke-width='1'/>
+<rect x='620' y='70' width='12' height='12' rx='3' fill='#1e3a5f'/>
+<text x='638' y='80' font-size='12' fill='#666666' text-anchor='start'>AP50</text>
+<rect x='676.8' y='70' width='12' height='12' rx='3' fill='#9aa3ad'/>
+<text x='694.8' y='80' font-size='12' fill='#666666' text-anchor='start'>AP50-95</text>
+<text x='32' y='364' font-size='11' fill='#666666' text-anchor='start'>Source: Ultralytics evaluation of the fine-tuned model on the HIT-UAV test split. Mean over classes: mAP50 0.870, mAP50-95 0.558.</text>
+</svg>

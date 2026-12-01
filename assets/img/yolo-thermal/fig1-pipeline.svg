@@ -1,0 +1,49 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 300' width='900' height='300' font-family='Helvetica, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#5b6b7f'/></marker><marker id='b' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#c2410c'/></marker></defs>
+<text x='32' y='38' font-size='19' fill='#191919' text-anchor='start' font-weight="bold">The workflow at a glance</text>
+<text x='32' y='60' font-size='13' fill='#666666' text-anchor='start'>Six steps from public data to a field-ready detector; the article follows this order</text>
+<rect x='32' y='90' width='128' height='150' rx='6' fill='#ffffff' stroke='#c2c2c2' stroke-width='1.5'/>
+<circle cx='56' cy='116' r='14' fill='#1e3a5f'/>
+<text x='56' y='121' font-size='13' fill='#ffffff' text-anchor='middle' font-weight="bold">1</text>
+<text x='44' y='160' font-size='14' fill='#191919' text-anchor='start' font-weight="bold">Choose model</text>
+<text x='44' y='185' font-size='12' fill='#666666' text-anchor='start'>YOLO11n, COCO-</text>
+<text x='44' y='202' font-size='12' fill='#666666' text-anchor='start'>pretrained, 2.6M</text>
+<line x1='162' y1='165' x2='174' y2='165' stroke='#1e3a5f' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='176' y='90' width='128' height='150' rx='6' fill='#ffffff' stroke='#c2c2c2' stroke-width='1.5'/>
+<circle cx='200' cy='116' r='14' fill='#1e3a5f'/>
+<text x='200' y='121' font-size='13' fill='#ffffff' text-anchor='middle' font-weight="bold">2</text>
+<text x='188' y='160' font-size='14' fill='#191919' text-anchor='start' font-weight="bold">Source data</text>
+<text x='188' y='185' font-size='12' fill='#666666' text-anchor='start'>HIT-UAV thermal,</text>
+<text x='188' y='202' font-size='12' fill='#666666' text-anchor='start'>CC BY 4.0</text>
+<line x1='306' y1='165' x2='318' y2='165' stroke='#1e3a5f' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='320' y='90' width='128' height='150' rx='6' fill='#ffffff' stroke='#c2c2c2' stroke-width='1.5'/>
+<circle cx='344' cy='116' r='14' fill='#1e3a5f'/>
+<text x='344' y='121' font-size='13' fill='#ffffff' text-anchor='middle' font-weight="bold">3</text>
+<text x='332' y='160' font-size='14' fill='#191919' text-anchor='start' font-weight="bold">Prepare</text>
+<text x='332' y='185' font-size='12' fill='#666666' text-anchor='start'>Check class map,</text>
+<text x='332' y='202' font-size='12' fill='#666666' text-anchor='start'>split, configure</text>
+<line x1='450' y1='165' x2='462' y2='165' stroke='#1e3a5f' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='464' y='90' width='128' height='150' rx='6' fill='#ffffff' stroke='#c2c2c2' stroke-width='1.5'/>
+<circle cx='488' cy='116' r='14' fill='#1e3a5f'/>
+<text x='488' y='121' font-size='13' fill='#ffffff' text-anchor='middle' font-weight="bold">4</text>
+<text x='476' y='160' font-size='14' fill='#191919' text-anchor='start' font-weight="bold">Baseline</text>
+<text x='476' y='185' font-size='12' fill='#666666' text-anchor='start'>Score stock model</text>
+<text x='476' y='202' font-size='12' fill='#666666' text-anchor='start'>before training</text>
+<line x1='594' y1='165' x2='606' y2='165' stroke='#1e3a5f' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='608' y='90' width='128' height='150' rx='6' fill='#ffffff' stroke='#c2c2c2' stroke-width='1.5'/>
+<circle cx='632' cy='116' r='14' fill='#1e3a5f'/>
+<text x='632' y='121' font-size='13' fill='#ffffff' text-anchor='middle' font-weight="bold">5</text>
+<text x='620' y='160' font-size='14' fill='#191919' text-anchor='start' font-weight="bold">Fine-tune</text>
+<text x='620' y='185' font-size='12' fill='#666666' text-anchor='start'>Train on 2,029</text>
+<text x='620' y='202' font-size='12' fill='#666666' text-anchor='start'>thermal frames</text>
+<line x1='738' y1='165' x2='750' y2='165' stroke='#1e3a5f' stroke-width='1.5' marker-end='url(#a)'/>
+<rect x='752' y='90' width='128' height='150' rx='6' fill='#ffffff' stroke='#c2c2c2' stroke-width='1.5'/>
+<circle cx='776' cy='116' r='14' fill='#1e3a5f'/>
+<text x='776' y='121' font-size='13' fill='#ffffff' text-anchor='middle' font-weight="bold">6</text>
+<text x='764' y='160' font-size='14' fill='#191919' text-anchor='start' font-weight="bold">Evaluate</text>
+<text x='764' y='185' font-size='12' fill='#666666' text-anchor='start'>Recall, misses,</text>
+<text x='764' y='202' font-size='12' fill='#666666' text-anchor='start'>altitude, threshold</text>
+<rect x='32' y='252' width='836' height='30' rx='4' fill='#eef1f5'/>
+<text x='450' y='272' font-size='12' fill='#191919' text-anchor='middle'>Then: validate on your own sensor and terrain before any operational use (Step 8)</text>
+</svg>

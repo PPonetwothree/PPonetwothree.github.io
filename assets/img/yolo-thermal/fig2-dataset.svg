@@ -1,0 +1,56 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 430' width='900' height='430' font-family='Helvetica, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#5b6b7f'/></marker><marker id='b' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#c2410c'/></marker></defs>
+<text x='32' y='38' font-size='19' fill='#191919' text-anchor='start' font-weight="bold">HIT-UAV at a glance</text>
+<text x='32' y='60' font-size='13' fill='#666666' text-anchor='start'>Labelled objects in the training split by class, and people labelled at each flight altitude (all splits)</text>
+<text x='32' y='100' font-size='14' fill='#191919' text-anchor='start' font-weight="bold">Training objects by class</text>
+<text x='130' y='147' font-size='13' fill='#191919' text-anchor='end'>Person</text>
+<path d='M140,131 H386.0 Q390.0,131 390.0,135 V153 Q390.0,157 386.0,157 H140 Z' fill='#1e3a5f'/>
+<text x='398.0' y='149' font-size='12' fill='#191919' text-anchor='start'>8,533</text>
+<text x='130' y='205' font-size='13' fill='#191919' text-anchor='end'>Car</text>
+<path d='M140,189 H289.90249619125746 Q293.90249619125746,189 293.90249619125746,193 V211 Q293.90249619125746,215 289.90249619125746,215 H140 Z' fill='#1e3a5f'/>
+<text x='301.90249619125746' y='207' font-size='12' fill='#191919' text-anchor='start'>5,253</text>
+<text x='130' y='263' font-size='13' fill='#191919' text-anchor='end'>Bicycle</text>
+<path d='M140,247 H242.35181061760227 Q246.35181061760227,247 246.35181061760227,251 V269 Q246.35181061760227,273 242.35181061760227,273 H140 Z' fill='#1e3a5f'/>
+<text x='254.35181061760227' y='265' font-size='12' fill='#191919' text-anchor='start'>3,630</text>
+<text x='130' y='321' font-size='13' fill='#191919' text-anchor='end'>Other vehicle</text>
+<path d='M140,305 H140.0 Q142.98839798429626,305 142.98839798429626,307.9883979842963 V328.0116020157037 Q142.98839798429626,331 140.0,331 H140 Z' fill='#1e3a5f'/>
+<text x='150.98839798429626' y='323' font-size='12' fill='#191919' text-anchor='start'>102</text>
+<line x1='140' y1='118' x2='140' y2='355' stroke='#c2c2c2' stroke-width='1'/>
+<text x='470' y='100' font-size='14' fill='#191919' text-anchor='start' font-weight="bold">People labelled by flight altitude</text>
+<line x1='492' y1='360.0' x2='880' y2='360.0' stroke='#e7e7e7' stroke-width='1'/>
+<text x='486' y='364.0' font-size='11' fill='#666666' text-anchor='end'>0</text>
+<line x1='492' y1='297.14285714285717' x2='880' y2='297.14285714285717' stroke='#e7e7e7' stroke-width='1'/>
+<text x='486' y='301.14285714285717' font-size='11' fill='#666666' text-anchor='end'>2,000</text>
+<line x1='492' y1='234.28571428571428' x2='880' y2='234.28571428571428' stroke='#e7e7e7' stroke-width='1'/>
+<text x='486' y='238.28571428571428' font-size='11' fill='#666666' text-anchor='end'>4,000</text>
+<line x1='492' y1='171.42857142857142' x2='880' y2='171.42857142857142' stroke='#e7e7e7' stroke-width='1'/>
+<text x='486' y='175.42857142857142' font-size='11' fill='#666666' text-anchor='end'>6,000</text>
+<path d='M500,360 V167.00571428571428 Q500,163.00571428571428 504,163.00571428571428 H534 Q538,163.00571428571428 538,167.00571428571428 V360 Z' fill='#1e3a5f'/>
+<text x='519' y='378' font-size='12' fill='#666666' text-anchor='middle'>60</text>
+<text x='519' y='157.00571428571428' font-size='11' fill='#191919' text-anchor='middle'>6,268</text>
+<path d='M546,360 V332.76 Q546,328.76 550,328.76 H580 Q584,328.76 584,332.76 V360 Z' fill='#1e3a5f'/>
+<text x='565' y='378' font-size='12' fill='#666666' text-anchor='middle'>70</text>
+<text x='565' y='322.76' font-size='11' fill='#191919' text-anchor='middle'>994</text>
+<path d='M592,360 V322.64 Q592,318.64 596,318.64 H626 Q630,318.64 630,322.64 V360 Z' fill='#1e3a5f'/>
+<text x='611' y='378' font-size='12' fill='#666666' text-anchor='middle'>80</text>
+<text x='611' y='312.64' font-size='11' fill='#191919' text-anchor='middle'>1,316</text>
+<path d='M638,360 V350.51714285714286 Q638,346.51714285714286 642,346.51714285714286 H672 Q676,346.51714285714286 676,350.51714285714286 V360 Z' fill='#1e3a5f'/>
+<text x='657' y='378' font-size='12' fill='#666666' text-anchor='middle'>90</text>
+<text x='657' y='340.51714285714286' font-size='11' fill='#191919' text-anchor='middle'>429</text>
+<path d='M684,360 V338.51142857142855 Q684,334.51142857142855 688,334.51142857142855 H718 Q722,334.51142857142855 722,338.51142857142855 V360 Z' fill='#1e3a5f'/>
+<text x='703' y='378' font-size='12' fill='#666666' text-anchor='middle'>100</text>
+<text x='703' y='328.51142857142855' font-size='11' fill='#191919' text-anchor='middle'>811</text>
+<path d='M730,360 V337.82 Q730,333.82 734,333.82 H764 Q768,333.82 768,337.82 V360 Z' fill='#1e3a5f'/>
+<text x='749' y='378' font-size='12' fill='#666666' text-anchor='middle'>110</text>
+<text x='749' y='327.82' font-size='11' fill='#191919' text-anchor='middle'>833</text>
+<path d='M776,360 V343.16285714285715 Q776,339.16285714285715 780,339.16285714285715 H810 Q814,339.16285714285715 814,343.16285714285715 V360 Z' fill='#1e3a5f'/>
+<text x='795' y='378' font-size='12' fill='#666666' text-anchor='middle'>120</text>
+<text x='795' y='333.16285714285715' font-size='11' fill='#191919' text-anchor='middle'>663</text>
+<path d='M822,360 V332.63428571428574 Q822,328.63428571428574 826,328.63428571428574 H856 Q860,328.63428571428574 860,332.63428571428574 V360 Z' fill='#1e3a5f'/>
+<text x='841' y='378' font-size='12' fill='#666666' text-anchor='middle'>130</text>
+<text x='841' y='322.63428571428574' font-size='11' fill='#191919' text-anchor='middle'>998</text>
+<line x1='492' y1='360' x2='880' y2='360' stroke='#c2c2c2' stroke-width='1'/>
+<text x='690' y='396' font-size='12' fill='#666666' text-anchor='middle'>Altitude (m)</text>
+<text x='32' y='414' font-size='11' fill='#666666' text-anchor='start'>Source: HIT-UAV (Suo et al., 2023), CC BY 4.0. 2,898 images: 2,029 train / 290 validation / 579 test. Counts from the YOLO label files.</text>
+</svg>
