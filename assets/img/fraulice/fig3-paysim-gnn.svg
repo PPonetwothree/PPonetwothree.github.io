@@ -1,0 +1,45 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 380' width='900' height='380' font-family='"IBM Plex Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace'>
+<rect width='100%' height='100%' fill='#0b0b10'/>
+<defs><linearGradient id='inf' x1='0' x2='1' y1='0' y2='0'><stop offset='0' stop-color='#000004'/><stop offset='0.25' stop-color='#57106e'/><stop offset='0.5' stop-color='#bc3754'/><stop offset='0.75' stop-color='#f98e09'/><stop offset='1' stop-color='#fcffa4'/></linearGradient></defs>
+<path d='M14,36 V14 H36' fill='none' stroke='#f98e09' stroke-width='2'/>
+<path d='M886,36 V14 H864' fill='none' stroke='#f98e09' stroke-width='2'/>
+<path d='M14,344 V366 H36' fill='none' stroke='#f98e09' stroke-width='2'/>
+<path d='M886,344 V366 H864' fill='none' stroke='#f98e09' stroke-width='2'/>
+<rect x='36' y='30' width='828' height='3' fill='url(#inf)'/>
+<text x='36' y='58' font-size='11' fill='#f98e09' letter-spacing='2'>FIG 03 //</text>
+<text x='128' y='58' font-size='14' fill='#ece6da' font-weight='bold' letter-spacing='1'>A TEST GAIN VALIDATION CANNOT SEE</text>
+<text x='36' y='78' font-size='11.5' fill='#9a93a8'>PaySim without sender balances, transaction features only (B1). Mean over seeds.</text>
+<circle cx='846' cy='56' r='4' fill='#d44842'/>
+<text x='838' y='60' font-size='10' fill='#9a93a8' text-anchor='end' letter-spacing='2'>REC</text>
+<rect x='230' y='97' width='12' height='10' fill='#9a93a8'/>
+<text x='248' y='106' font-size='11' fill='#ece6da'>validation</text>
+<rect x='420' y='97' width='12' height='10' fill='#f98e09'/>
+<text x='438' y='106' font-size='11' fill='#ece6da'>test</text>
+<line x1='230.0' y1='120' x2='230.0' y2='294' stroke='#262433'/>
+<text x='230.0' y='312' font-size='10.5' fill='#9a93a8' text-anchor='middle'>0.00</text>
+<line x1='377.5' y1='120' x2='377.5' y2='294' stroke='#262433'/>
+<text x='377.5' y='312' font-size='10.5' fill='#9a93a8' text-anchor='middle'>0.25</text>
+<line x1='525.0' y1='120' x2='525.0' y2='294' stroke='#262433'/>
+<text x='525.0' y='312' font-size='10.5' fill='#9a93a8' text-anchor='middle'>0.50</text>
+<line x1='672.5' y1='120' x2='672.5' y2='294' stroke='#262433'/>
+<text x='672.5' y='312' font-size='10.5' fill='#9a93a8' text-anchor='middle'>0.75</text>
+<line x1='820.0' y1='120' x2='820.0' y2='294' stroke='#262433'/>
+<text x='820.0' y='312' font-size='10.5' fill='#9a93a8' text-anchor='middle'>1.00</text>
+<text x='525' y='330' font-size='10.5' fill='#9a93a8' text-anchor='middle'>test PR-AUC</text>
+<text x='218' y='150' font-size='11.5' fill='#ece6da' text-anchor='end'>XGBoost (3 seeds)</text>
+<rect x='230' y='130' width='185.3' height='14' fill='#9a93a8'/>
+<text x='421.3' y='141' font-size='10.5' fill='#9a93a8'>0.314</text>
+<rect x='230' y='147' width='305.6' height='18' fill='#f98e09'/>
+<text x='541.6' y='161' font-size='11' fill='#ece6da' font-weight='bold'>0.518</text>
+<text x='218' y='208' font-size='11.5' fill='#ece6da' text-anchor='end'>Edge-SAGE (3 seeds)</text>
+<rect x='230' y='188' width='181.7' height='14' fill='#9a93a8'/>
+<text x='417.7' y='199' font-size='10.5' fill='#9a93a8'>0.308</text>
+<rect x='230' y='205' width='332.8' height='18' fill='#f98e09'/>
+<text x='568.8' y='219' font-size='11' fill='#ece6da' font-weight='bold'>0.564</text>
+<text x='218' y='266' font-size='11.5' fill='#ece6da' text-anchor='end'>Edge-GAT (2 seeds)</text>
+<rect x='230' y='246' width='181.7' height='14' fill='#9a93a8'/>
+<text x='417.7' y='257' font-size='10.5' fill='#9a93a8'>0.308</text>
+<rect x='230' y='263' width='333.9' height='18' fill='#f98e09'/>
+<text x='569.9' y='277' font-size='11' fill='#ece6da' font-weight='bold'>0.566</text>
+<text x='36' y='352' font-size='10.5' fill='#9a93a8'>Validation (0.06% fraud) and test (0.42% fraud) PR-AUC are not comparable with each other; compare within a split.</text>
+</svg>
