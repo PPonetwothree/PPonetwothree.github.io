@@ -1,0 +1,32 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 320' width='900' height='320' font-family='Helvetica, Arial, sans-serif'>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='32' y='38' font-size='19' fill='#111111' font-weight='bold'>Evidence classes before and after other accounts were added</text>
+<text x='32' y='60' font-size='13' fill='#555555'>Number of events in each class; version 0.5.0 (54 events) and version 0.10.0 (55 events)</text>
+<g font-size='12'>
+<rect x='32' y='80' width='12' height='12' fill='#1f7a3a'/><text x='50' y='91' fill='#111111'>GREEN independently corroborated</text>
+<rect x='262' y='80' width='12' height='12' fill='#2563c9'/><text x='280' y='91' fill='#111111'>BLUE Indian official</text>
+<rect x='418' y='80' width='12' height='12' fill='#b45309'/><text x='436' y='91' fill='#111111'>AMBER media / analytical</text>
+<rect x='610' y='80' width='12' height='12' fill='#6b6b6b'/><text x='628' y='91' fill='#111111'>GREY unverified / disputed</text>
+</g>
+<text x='32' y='140' font-size='13' fill='#111111' font-weight='bold'>v0.5.0</text>
+<text x='32' y='156' font-size='11' fill='#555555'>before other accounts</text>
+<!-- scale: 680px / 55 events = 12.364 px per event, start x=160 -->
+<rect x='160' y='122' width='10.4' height='40' rx='0' fill='#1f7a3a'/>
+<rect x='172.4' y='122' width='616.2' height='40' fill='#2563c9'/>
+<rect x='790.6' y='122' width='10.4' height='40' fill='#b45309'/>
+<rect x='803' y='122' width='22.7' height='40' fill='#6b6b6b'/>
+<text x='481' y='147' font-size='13' fill='#ffffff' font-weight='bold' text-anchor='middle'>50 BLUE</text>
+<text x='835' y='147' font-size='12' fill='#111111'>1 · 1 · 2</text>
+<text x='32' y='210' font-size='13' fill='#111111' font-weight='bold'>v0.10.0</text>
+<text x='32' y='226' font-size='11' fill='#555555'>with other accounts</text>
+<rect x='160' y='192' width='245.3' height='40' fill='#1f7a3a'/>
+<rect x='407.3' y='192' width='393.6' height='40' fill='#2563c9'/>
+<rect x='802.9' y='192' width='10.4' height='40' fill='#b45309'/>
+<rect x='815.3' y='192' width='22.7' height='40' fill='#6b6b6b'/>
+<text x='283' y='217' font-size='13' fill='#ffffff' font-weight='bold' text-anchor='middle'>20 GREEN</text>
+<text x='604' y='217' font-size='13' fill='#ffffff' font-weight='bold' text-anchor='middle'>32 BLUE</text>
+<text x='846' y='217' font-size='12' fill='#111111'>1 · 2</text>
+<text x='32' y='268' font-size='12' fill='#555555'>Small segments, left to right: GREEN, AMBER, GREY. In 0.6.0, 18 events moved from BLUE to GREEN and one new event</text>
+<text x='32' y='285' font-size='12' fill='#555555'>(the 7 May air engagement) entered as GREEN. The two GREY events are claims India rejected as disinformation.</text>
+<text x='32' y='302' font-size='12' fill='#555555'>Author's illustration from the project's data.</text>
+</svg>
