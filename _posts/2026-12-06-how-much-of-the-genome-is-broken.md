@@ -1,7 +1,7 @@
 ---
 title: "How Much of the Genome Is Broken? Copy-Number Burden and Survival in Soft-Tissue Sarcoma"
 author: Aadi Singh
-date: 2026-12-07 12:00:00 +0000
+date: 2026-12-06 22:45:00 +0000
 tags: [cancer, sarcoma, genomics, survival-analysis, machine-learning, tcga]
 excerpt: "In 255 sarcoma patients from the TCGA PanCancer Atlas, the share of the genome altered by copy-number change predicted death and progression better than tumour subtype, mutation burden or MSI. Each standard deviation of genome alteration raised the hazard of death by 38%."
 ---
