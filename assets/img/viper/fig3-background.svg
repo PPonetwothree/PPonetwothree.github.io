@@ -1,0 +1,52 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 500' width='900' height='500' font-family='"IBM Plex Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace'>
+<rect width='100%' height='100%' fill='#0b0b10'/>
+<defs><linearGradient id='inf' x1='0' x2='1' y1='0' y2='0'><stop offset='0' stop-color='#000004'/><stop offset='0.25' stop-color='#57106e'/><stop offset='0.5' stop-color='#bc3754'/><stop offset='0.75' stop-color='#f98e09'/><stop offset='1' stop-color='#fcffa4'/></linearGradient></defs>
+<path d='M14,36 V14 H36' fill='none' stroke='#f98e09' stroke-width='2'/>
+<path d='M886,36 V14 H864' fill='none' stroke='#f98e09' stroke-width='2'/>
+<path d='M14,464 V486 H36' fill='none' stroke='#f98e09' stroke-width='2'/>
+<path d='M886,464 V486 H864' fill='none' stroke='#f98e09' stroke-width='2'/>
+<rect x='36' y='30' width='828' height='3' fill='url(#inf)'/>
+<text x='36' y='58' font-size='11' fill='#f98e09' letter-spacing='2'>FIG 03 //</text>
+<text x='128' y='58' font-size='14' fill='#ece6da' font-weight='bold' letter-spacing='1'>THREE SIMULATED HOURS OF ORDINARY ACTIVITY</text>
+<text x='36' y='78' font-size='11.5' fill='#9a93a8'>Airport site, no injected attack: patrols, vehicles, animals, wind and a few loiterers. 5,261 observations.</text>
+<circle cx='846' cy='56' r='4' fill='#d44842'/>
+<text x='838' y='60' font-size='10' fill='#9a93a8' text-anchor='end' letter-spacing='2'>SIM</text>
+<text x='268' y='135' font-size='11.5' fill='#ece6da' text-anchor='end'>normal activity</text>
+<text x='268' y='150' font-size='10' fill='#5b6b7a' text-anchor='end'>INFO</text>
+<rect x='280' y='120' width='280.0' height='34' fill='#5b6b7a' opacity='0.9'/>
+<text x='568.0' y='135' font-size='12' fill='#ece6da' text-anchor='start' font-weight="bold">371</text>
+<text x='568.0' y='150' font-size='10' fill='#9a93a8' text-anchor='start'>logged, auto-closed, no operator action</text>
+<text x='268' y='191' font-size='11.5' fill='#ece6da' text-anchor='end'>environmental disturbance</text>
+<text x='268' y='206' font-size='10' fill='#3f8f6b' text-anchor='end'>LOW</text>
+<rect x='280' y='176' width='40.75471698113208' height='34' fill='#3f8f6b' opacity='0.9'/>
+<text x='328.7547169811321' y='191' font-size='12' fill='#ece6da' text-anchor='start' font-weight="bold">54</text>
+<text x='328.7547169811321' y='206' font-size='10' fill='#9a93a8' text-anchor='start'>wildlife, wind on the fence</text>
+<text x='268' y='247' font-size='11.5' fill='#ece6da' text-anchor='end'>unverified movement</text>
+<text x='268' y='262' font-size='10' fill='#d9a21b' text-anchor='end'>MEDIUM</text>
+<rect x='280' y='232' width='13.584905660377359' height='34' fill='#d9a21b' opacity='0.9'/>
+<text x='301.58490566037733' y='247' font-size='12' fill='#ece6da' text-anchor='start' font-weight="bold">18</text>
+<text x='301.58490566037733' y='262' font-size='10' fill='#9a93a8' text-anchor='start'>single modality, nobody authorised</text>
+<text x='268' y='303' font-size='11.5' fill='#ece6da' text-anchor='end'>potential perimeter anomaly</text>
+<text x='268' y='318' font-size='10' fill='#e0612b' text-anchor='end'>HIGH</text>
+<rect x='280' y='288' width='10.566037735849056' height='34' fill='#e0612b' opacity='0.9'/>
+<text x='298.5660377358491' y='303' font-size='12' fill='#ece6da' text-anchor='start' font-weight="bold">14</text>
+<text x='298.5660377358491' y='318' font-size='10' fill='#9a93a8' text-anchor='start'>corroborated, perimeter sensor involved</text>
+<text x='36' y='358' font-size='11' fill='#ece6da' text-anchor='start'>The 14 high alerts, checked against the simulator's ground truth at the moment of escalation:</text>
+<rect x='36' y='370' width='589.4285714285714' height='26' fill='#e0612b'/>
+<text x='330.7142857142857' y='388' font-size='11' fill='#ece6da' text-anchor='middle' font-weight="bold">10</text>
+<rect x='627.4285714285714' y='370' width='116.28571428571429' height='26' fill='#3f8f6b'/>
+<text x='685.5714285714286' y='388' font-size='11' fill='#ece6da' text-anchor='middle' font-weight="bold">2</text>
+<rect x='745.7142857142858' y='370' width='57.142857142857146' height='26' fill='#7fa7c9'/>
+<text x='774.2857142857143' y='388' font-size='11' fill='#ece6da' text-anchor='middle' font-weight="bold">1</text>
+<rect x='804.8571428571429' y='370' width='57.142857142857146' height='26' fill='#4b4660'/>
+<text x='833.4285714285714' y='388' font-size='11' fill='#ece6da' text-anchor='middle' font-weight="bold">1</text>
+<rect x='36' y='410' width='10' height='10' fill='#e0612b'/>
+<text x='52' y='419' font-size='10.5' fill='#9a93a8' text-anchor='start'>unauthorised person in zone (10)</text>
+<rect x='270.2' y='410' width='10' height='10' fill='#3f8f6b'/>
+<text x='286.2' y='419' font-size='10.5' fill='#9a93a8' text-anchor='start'>animal at the fence (2)</text>
+<rect x='451.59999999999997' y='410' width='10' height='10' fill='#7fa7c9'/>
+<text x='467.59999999999997' y='419' font-size='10.5' fill='#9a93a8' text-anchor='start'>authorised vehicle (1)</text>
+<rect x='626.4' y='410' width='10' height='10' fill='#4b4660'/>
+<text x='642.4' y='419' font-size='10.5' fill='#9a93a8' text-anchor='start'>zone empty (1)</text>
+<text x='36' y='470' font-size='10.5' fill='#9a93a8' text-anchor='start'>Three runs x 60 sim-minutes, seeds 1-3, about 1 random event/min. Records counted by final state.</text>
+</svg>
