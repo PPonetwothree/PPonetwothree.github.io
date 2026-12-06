@@ -6,7 +6,7 @@ tags: [cancer, game-design, accessibility, privacy, health]
 excerpt: "A cozy pixel-art world where nothing is required: you can explore, rest, learn a little about cancer, or write privately, and skipping anything costs you nothing. The design rules behind it, the clinical gate on its educational content, and why it is still a preview."
 ---
 
-*Project note on PROJECT HOPE, a browser game built with Phaser, React and TypeScript. The code, design documents and test suite are on [GitHub](https://github.com/PPonetwothree/project-hope). This is a preview build: its educational content has not been reviewed by a clinician, and the game is not medical advice, a medical device or therapy.*
+*Project note on PROJECT HOPE, a browser game built with Phaser, React and TypeScript. You can [play the preview in your browser](https://pponetwothree.github.io/project-hope/): it needs no account, and nothing you do in it leaves your device. The code, design documents and test suite are on [GitHub](https://github.com/PPonetwothree/project-hope). This is a preview build: its educational content has not been reviewed by a clinician, and the game is not medical advice, a medical device or therapy.*
 
 <p class="abstract"><strong>Summary.</strong> Most health apps for people with cancer are trackers, reminders or information portals, and almost all of them ask something of the user. PROJECT HOPE asks nothing. It is a small pixel-art world with five places to walk around, nine characters to talk to, 20 optional quests and 20 short activities. Every activity can be paused, left or skipped, and skipping a quest gives the same reward as finishing it. There are no timers, scores, streaks or leaderboards. A library of sample lessons about cancer sits behind a clinical review gate, so that in a production build only clinician-approved content can appear; today that means none. Everything the player writes stays on their device, and the game makes no network requests once it has loaded. It works offline, by keyboard, mouse or touch, and with large text, high contrast and reduced motion. It passes 57 unit tests and 24 browser tests, but it has not yet been reviewed by clinicians, a safeguarding lead or disabled players, and it is not ready for patients.</p>
 
@@ -158,6 +158,6 @@ The next steps depend on other people more than on code. The game needs clinical
 - World Health Organization. *Cancer* (fact sheet). [who.int](https://www.who.int/news-room/fact-sheets/detail/cancer)
 - World Health Organization. *Palliative care* (fact sheet). [who.int](https://www.who.int/news-room/fact-sheets/detail/palliative-care)
 - World Wide Web Consortium (2018). *Web Content Accessibility Guidelines (WCAG) 2.1*. [w3.org](https://www.w3.org/TR/WCAG21/)
-- Singh, A. (2026). *PROJECT HOPE: Beyond the Diagnosis*. [Code](https://github.com/PPonetwothree/project-hope)
+- Singh, A. (2026). *PROJECT HOPE: Beyond the Diagnosis*. [Code](https://github.com/PPonetwothree/project-hope) · [Playable preview](https://pponetwothree.github.io/project-hope/)
 
 </div>
