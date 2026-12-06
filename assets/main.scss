@@ -1,6 +1,7 @@
 ---
 ---
 @import url("https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap");
 @import "minima";
 
 figure { margin: 1.5em 0; text-align: center; }
@@ -281,3 +282,167 @@ figcaption { font-family: Arial, sans-serif; color: #555; }
   .w1-marquee span { animation: none; padding-left: 0; }
   .w1-new { animation: none; }
 }
+
+/* ---------- Clinical skin: medical research posts (wrap body in <div class="med">) ----------
+   Overrides the Web 1.0 paper panel for posts that contain .med only. */
+$med-ink: #1c2b33;
+$med-muted: #5b6b73;
+$med-teal: #0f766e;
+$med-teal-soft: #e8f4f2;
+$med-navy: #0b3b5c;
+$med-line: #d6e2e6;
+$med-alert: #b42318;
+$med-sans: "IBM Plex Sans", "Segoe UI", Arial, sans-serif;
+$med-serif: "Source Serif 4", Georgia, serif;
+
+.page-content > .wrapper:has(.med) {
+  background: #fff;
+  border: 1px solid $med-line;
+  border-top: 5px solid $med-teal;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(11, 59, 92, .06), 0 8px 24px rgba(11, 59, 92, .08);
+}
+.post:has(.med) { color: $med-ink; }
+.post:has(.med) .post-title {
+  font-family: $med-sans;
+  font-weight: 600;
+  color: $med-navy;
+  font-size: 32px;
+  line-height: 1.25;
+  background: none;
+  padding-bottom: 0;
+}
+@media screen and (max-width: 600px) { .post:has(.med) .post-title { font-size: 24px; } }
+.post:has(.med) .post-meta { font-family: $med-sans; color: $med-muted; font-size: 13px; letter-spacing: .02em; }
+
+.med { font-family: $med-serif; font-size: 17.5px; line-height: 1.7; color: $med-ink; }
+.med a, .med a:visited { color: $med-teal; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.med a:hover { color: $med-navy; }
+.med p { text-align: justify; hyphens: auto; }
+.med h2 {
+  font-family: $med-sans;
+  font-weight: 600;
+  font-size: 22px;
+  color: $med-navy;
+  border-bottom: 1px solid $med-line;
+  padding-bottom: 6px;
+  margin-top: 1.8em;
+}
+.med h3 { font-family: $med-sans; font-weight: 600; font-size: 18px; color: $med-teal; margin-top: 1.5em; }
+.med strong { color: $med-navy; }
+.med code { background: $med-teal-soft; color: $med-navy; border: 1px solid $med-line; border-radius: 3px; font-size: 14px; }
+
+.med-kicker {
+  font-family: $med-sans;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: $med-teal;
+  margin: 0 0 4px;
+  text-align: left !important;
+}
+.med-kicker::before {
+  content: "+";
+  display: inline-block;
+  width: 18px; height: 18px;
+  line-height: 18px;
+  margin-right: 8px;
+  text-align: center;
+  font-size: 15px;
+  color: #fff;
+  background: $med-teal;
+  border-radius: 3px;
+}
+.med-ecg { display: block; width: 100%; height: 34px; margin: 2px 0 18px; }
+.med-ecg polyline { fill: none; stroke: $med-teal; stroke-width: 2; stroke-linejoin: round; vector-effect: non-scaling-stroke; opacity: .85; }
+
+.med-glance {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid $med-line;
+  border-radius: 6px;
+  margin: 1.4em 0;
+  overflow: hidden;
+}
+.med-glance > div { padding: 14px 16px; border-right: 1px solid $med-line; background: #fbfdfd; }
+.med-glance > div:last-child { border-right: 0; }
+.med-v { display: block; font-family: $med-sans; font-size: 24px; font-weight: 600; color: $med-navy; line-height: 1.2; }
+.med-v.med-hi { color: $med-alert; }
+.med-l { display: block; font-family: $med-sans; font-size: 12.5px; color: $med-muted; line-height: 1.35; margin-top: 3px; }
+@media (max-width: 600px) {
+  .med-glance { grid-template-columns: 1fr 1fr; }
+  .med-glance > div:nth-child(2) { border-right: 0; }
+  .med-glance > div:nth-child(-n+2) { border-bottom: 1px solid $med-line; }
+}
+
+.med-abstract, .med-protocol, .med-finding, .med-limits {
+  border: 1px solid $med-line;
+  border-radius: 6px;
+  padding: 14px 20px 4px;
+  margin: 1.4em 0;
+  font-size: 16.5px;
+}
+.med-abstract { background: $med-teal-soft; border-left: 4px solid $med-teal; }
+.med-protocol { background: #f7f9fa; }
+.med-protocol > p:first-child, .med-limits > p:first-child {
+  font-family: $med-sans; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: $med-muted; margin-bottom: 6px;
+}
+.med-protocol ul, .med-limits ul { margin-left: 1.1em; }
+.med-protocol li, .med-limits li { margin-bottom: .35em; }
+.med-finding { background: #fff; border-left: 4px solid $med-alert; }
+.med-finding strong:first-child { color: $med-alert; }
+.med-limits { background: #fffaf0; border-color: #ecdcb8; border-left: 4px solid #c58a12; }
+
+.med-tag {
+  display: inline-block;
+  font-family: $med-sans;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: $med-navy;
+  border-radius: 3px;
+  padding: 1px 7px;
+  margin-right: 8px;
+  vertical-align: 1px;
+}
+.med-tcap { font-family: $med-sans; font-size: 14.5px; font-weight: 600; color: $med-navy; margin: 1.6em 0 .4em; text-align: left !important; }
+.med-note { font-family: $med-sans; font-size: 13px; color: $med-muted; margin-top: -.6em; text-align: left !important; }
+
+.page-content .med table:not(.w1-table) {
+  font-family: $med-sans;
+  font-size: 14px;
+  border: 1px solid $med-line;
+  border-collapse: collapse;
+  border-radius: 6px;
+  background: #fff;
+  width: 100%;
+}
+.page-content .med table:not(.w1-table) th {
+  background: $med-navy;
+  color: #fff;
+  font-weight: 600;
+  border: 0;
+  border-bottom: 2px solid $med-teal;
+  padding: 8px 10px;
+  white-space: nowrap;
+}
+.page-content .med table:not(.w1-table) td { border: 0; border-bottom: 1px solid $med-line; padding: 7px 10px; }
+.page-content .med table:not(.w1-table) tr:nth-child(even) { background: #f4f8f9; }
+.page-content .med table:not(.w1-table) tr:last-child td { border-bottom: 0; background: $med-teal-soft; }
+
+.med figure {
+  border: 1px solid $med-line;
+  border-radius: 6px;
+  padding: 12px 12px 10px;
+  margin: 1.6em 0;
+  background: #fff;
+}
+.med figure img { border: 0; border-radius: 0 !important; max-width: 100%; }
+.med figcaption { font-family: $med-sans; font-size: 13.5px; color: $med-muted; text-align: left; margin-top: 10px; padding-top: 10px; border-top: 1px solid $med-line; line-height: 1.5; }
+
+.med .references { font-family: $med-sans; font-size: 13.5px; color: $med-muted; border-top: 2px solid $med-navy; margin-top: 2.4em; }
+.med .references h2 { border: 0; font-size: 15px; letter-spacing: .1em; text-transform: uppercase; color: $med-navy; }
+.med .references li:target { background: $med-teal-soft; }
