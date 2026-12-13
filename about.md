@@ -14,7 +14,7 @@ description: "Aadi Singh: a business-analytics student building China influence 
       <div class="mag-kick">About</div>
       <h1 class="about-title">Hi, I'm Aadi.</h1>
       <p class="about-dek">Mostly found on a mountain or behind a steering wheel. Reads Advaita, defence systems and old war histories. Also reads job descriptions for fun and applies anyway, for the quiet thrill of the rejection email.</p>
-      <p class="about-links"><a class="mag-pill" href="https://github.com/PPonetwothree">GitHub</a> <a class="mag-pill" href="https://aadisingh.netlify.app">Portfolio</a> <a class="mag-pill" href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
+      <p class="about-links"><a class="mag-pill" href="https://github.com/PPonetwothree">GitHub</a> <a class="mag-pill" href="https://aadisingh.netlify.app">Portfolio</a> <a class="mag-pill" href="{{ '/subscribe/' | relative_url }}">Subscribe</a></p>
     </div>
     <div class="mag-art about-art"><img src="{{ '/assets/img/thumbs/about.svg' | relative_url }}" alt="A climber near a mountain summit with a red flag, and a small red car on the road below" width="640" height="480"></div>
   </div>

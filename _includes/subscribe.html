@@ -7,8 +7,9 @@
     <input id="subscribe-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
     <button type="submit">Subscribe</button>
   </form>
-  <p class="subscribe-alt">Or follow the <a href="{{ "/feed.xml" | relative_url }}">RSS feed</a>.</p>
+  <p class="subscribe-alt">Or <a href="{{ "/subscribe/" | relative_url }}">follow in a feed reader</a>.</p>
   {%- else %}
-  <p>Follow the <a href="{{ "/feed.xml" | relative_url }}">RSS feed</a> in any feed reader (Feedly, Inoreader, NetNewsWire) to get every new article.</p>
+  <p>Follow this site in a feed reader such as Feedly or Inoreader to see every new article as it is published.</p>
+  <p class="subscribe-cta"><a class="sub-btn" href="{{ "/subscribe/" | relative_url }}">Ways to subscribe →</a></p>
   {%- endif %}
 </section>

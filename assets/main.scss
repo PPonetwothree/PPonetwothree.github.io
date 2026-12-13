@@ -603,3 +603,19 @@ html.zoom-open { overflow: hidden; }
 .subscribe p a { text-decoration: underline; text-underline-offset: 3px; }
 /* Links inside running text are underlined so they don't rely on colour alone */
 .pg-dek a, .page-content .mag-read p a:not([class]) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+/* ===================== Subscribe page ===================== */
+.sub-page { padding-bottom: 64px; }
+.sub-card { border: 1px solid $mag-rule; border-radius: 8px; padding: 24px; margin: 0 0 20px; background: $mag-bg; }
+.sub-card h2 { font: 500 24px/1.2 $mag-display; margin: 0 0 8px; color: $mag-ink; }
+.sub-card p { font-size: 17px; line-height: 1.6; color: $mag-ink; margin: 0 0 12px; }
+.sub-card p a { color: $mag-red; text-decoration: underline; text-underline-offset: 3px; }
+.sub-card .sub-small { font-size: 15px; color: $mag-mute; margin-top: 18px; }
+.sub-readers { display: flex; flex-wrap: wrap; gap: 8px; }
+.sub-btn, a.sub-btn, a.sub-btn:visited { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 16px; border: 1px solid $mag-ink; border-radius: 999px; background: transparent; color: $mag-ink; font: 500 15px $mag-sans; text-decoration: none; cursor: pointer; }
+.sub-btn:hover, .sub-btn:focus-visible { background: $mag-ink; color: $mag-bg; }
+.sub-copy { display: flex; gap: 8px; }
+.sub-copy input { flex: 1 1 auto; min-width: 0; min-height: 40px; padding: 8px 12px; font: 14px ui-monospace, Menlo, Consolas, monospace; color: $mag-ink; background: $mag-tint; border: 1px solid $mag-rule; border-radius: 6px; }
+.subscribe-cta { margin-top: 14px !important; }
+.subscribe .sub-btn { text-decoration: none; }
+.sub-col { max-width: 720px; }
