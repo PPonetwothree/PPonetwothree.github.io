@@ -2,7 +2,7 @@
   <div class="mag-in mag-head">
     <a class="site-title" rel="author" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
     <nav class="site-nav" aria-label="Main">
-      <a href="{{ "/" | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Latest</a>
+      <a class="nav-latest" href="{{ "/" | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Latest</a>
       {%- for path in site.header_pages -%}
         {%- assign my_page = site.pages | where: "path", path | first -%}
         {%- if my_page.title -%}
@@ -10,6 +10,7 @@
         {%- endif -%}
       {%- endfor -%}
       <a class="mag-pill" href="{{ "/feed.xml" | relative_url }}">Subscribe</a>
+      {% include theme-toggle.html %}
     </nav>
   </div>
 </header>
