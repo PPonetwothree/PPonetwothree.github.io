@@ -1,0 +1,14 @@
+<section class="subscribe" aria-labelledby="subscribe-title">
+  <h2 id="subscribe-title">Get new articles</h2>
+  {%- if site.newsletter.buttondown and site.newsletter.buttondown != "" %}
+  <p>One email when something new is published. No spam; unsubscribe any time.</p>
+  <form class="subscribe-form" action="https://buttondown.com/api/emails/embed-subscribe/{{ site.newsletter.buttondown }}" method="post" target="_blank">
+    <label class="sr-only" for="subscribe-email">Email address</label>
+    <input id="subscribe-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+    <button type="submit">Subscribe</button>
+  </form>
+  <p class="subscribe-alt">Or follow the <a href="{{ "/feed.xml" | relative_url }}">RSS feed</a>.</p>
+  {%- else %}
+  <p>Follow the <a href="{{ "/feed.xml" | relative_url }}">RSS feed</a> in any feed reader (Feedly, Inoreader, NetNewsWire) to get every new article.</p>
+  {%- endif %}
+</section>

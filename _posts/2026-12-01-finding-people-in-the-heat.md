@@ -6,6 +6,8 @@ excerpt: "A reproducible study of adapting an off-the-shelf object detector to t
 kicker: "Machine learning"
 thumbnail: /assets/img/thumbs/finding-people-in-the-heat.svg
 image: /assets/img/og/finding-people-in-the-heat.jpg
+series: thermal-hadr
+series_part: 1
 ---
 
 *Technical report. A step-by-step study of fine-tuning a small object detector to find people in thermal drone imagery, evaluated the way a search team would use it. All results come from runs whose code is included.*

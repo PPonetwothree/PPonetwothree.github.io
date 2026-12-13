@@ -20,6 +20,17 @@ My blog, hosted with GitHub Pages and built with Jekyll (minima theme, restyled 
 
 You can do all of this from the GitHub website (Add file → Create new file), with no local setup.
 
+### Series
+
+To group posts into a series, add the series to `_data/series.yml` (a key and a title), then put `series: <key>` and `series_part: <number>` in each post's front matter. The post shows a "Part N of M" box at the top and a "Next in series" link at the end.
+
+## Comments and newsletter
+
+Both are off until you fill in `_config.yml`:
+
+- **Comments (giscus):** turn on Discussions in the repository settings (Settings → General → Features → Discussions), install the giscus app at https://github.com/apps/giscus for this repository, then open https://giscus.app, enter `PPonetwothree/PPonetwothree.github.io`, pick the *Announcements* category and copy its `data-category-id` into `giscus.category_id`.
+- **Email newsletter (Buttondown):** create a free account at https://buttondown.com and put your username in `newsletter.buttondown`. A signup form then appears under every article; until then the box links to the RSS feed.
+
 ## Preview locally (optional)
 ```
 bundle install

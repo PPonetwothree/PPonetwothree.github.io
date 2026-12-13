@@ -2,6 +2,7 @@
 layout: default
 ---
 {%- assign parts = page.title | split: ": " -%}
+<div class="read-progress" aria-hidden="true"><span></span></div>
 <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
 
   <header class="post-header mag-band">
@@ -17,34 +18,39 @@ layout: default
       </p>
     </div>
     {%- if page.thumbnail %}
-    <div class="mag-hero"><div class="mag-art"><img src="{{ page.thumbnail | relative_url }}" alt="" width="640" height="400"></div></div>
+    <div class="mag-hero"><div class="mag-art"><img src="{{ page.thumbnail | relative_url }}" alt="" width="640" height="400" fetchpriority="high"></div></div>
     {%- endif %}
   </header>
 
   <div class="post-content e-content mag-band" itemprop="articleBody">
-    <div class="mag-read">
-      {{ content }}
+    <div class="post-grid">
+      <div class="toc-wrap" hidden>
+        <details class="toc">
+          <summary>Contents</summary>
+          <nav aria-label="Table of contents"><ol></ol></nav>
+        </details>
+      </div>
+      <div class="mag-read">
+        {%- include series.html where="top" -%}
+        {{ content | replace: '<img ', '<img loading="lazy" decoding="async" ' }}
+        {%- include series.html where="bottom" -%}
+      </div>
     </div>
   </div>
 
   <footer class="mag-band mag-post-foot">
     <div class="mag-read">
+      {%- include share.html -%}
       {%- if page.tags.size > 0 -%}
       <p class="mag-tags">{% for t in page.tags %}<a href="{{ "/tags/" | relative_url }}#{{ t | slugify }}">{{ t }}</a>{% endfor %}</p>
       {%- endif -%}
+      {%- include subscribe.html -%}
+      {%- include comments.html -%}
     </div>
     <div class="mag-in">
-      <div class="mag-sec"><h2>Keep reading</h2><a href="{{ "/archive/" | relative_url }}">All articles →</a></div>
+      <div class="mag-sec"><h2>Related reading</h2><a href="{{ "/archive/" | relative_url }}">All articles →</a></div>
       <div class="mag-grid">
-        {%- assign shown = 0 -%}
-        {%- if page.previous %}{% include card.html post=page.previous %}{% assign shown = shown | plus: 1 %}{% endif -%}
-        {%- if page.next %}{% include card.html post=page.next %}{% assign shown = shown | plus: 1 %}{% endif -%}
-        {%- for post in site.posts -%}
-          {%- if shown >= 3 %}{% break %}{% endif -%}
-          {%- if post.url != page.url and post.url != page.previous.url and post.url != page.next.url -%}
-            {%- include card.html post=post -%}{%- assign shown = shown | plus: 1 -%}
-          {%- endif -%}
-        {%- endfor -%}
+        {%- include related.html -%}
       </div>
     </div>
   </footer>

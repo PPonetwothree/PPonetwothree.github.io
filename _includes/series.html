@@ -1,0 +1,25 @@
+{%- comment -%} Series navigator. include.where = "top" or "bottom". {%- endcomment -%}
+{%- if page.series and site.data.series[page.series] -%}
+{%- assign sparts = site.posts | where: "series", page.series | sort: "series_part" -%}
+{%- if include.where == "top" -%}
+<aside class="series-box" aria-label="Series">
+  <p class="series-head"><span class="series-label">Series · Part {{ page.series_part }} of {{ sparts.size }}</span> <b>{{ site.data.series[page.series].title }}</b></p>
+  <ol class="series-list">
+    {%- for p in sparts %}
+    {%- assign pt = p.title | split: ": " %}
+    <li>{% if p.url == page.url %}<span aria-current="page">{{ pt[0] | escape }}</span>{% else %}<a href="{{ p.url | relative_url }}">{{ pt[0] | escape }}</a>{% endif %}</li>
+    {%- endfor %}
+  </ol>
+</aside>
+{%- else -%}
+{%- for p in sparts -%}
+  {%- if p.url == page.url -%}{%- assign idx = forloop.index0 -%}{%- endif -%}
+{%- endfor -%}
+{%- assign nidx = idx | plus: 1 -%}
+{%- assign nxt = sparts[nidx] -%}
+{%- if nxt -%}
+{%- assign nt = nxt.title | split: ": " -%}
+<a class="series-next" href="{{ nxt.url | relative_url }}"><span>Next in “{{ site.data.series[page.series].title }}” · Part {{ nxt.series_part }}</span><b>{{ nt[0] | escape }} →</b></a>
+{%- endif -%}
+{%- endif -%}
+{%- endif -%}

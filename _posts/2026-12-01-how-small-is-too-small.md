@@ -7,6 +7,8 @@ excerpt: "The obvious limit on finding people from a drone is size: fly higher a
 kicker: "Machine learning"
 thumbnail: /assets/img/thumbs/how-small-is-too-small.svg
 image: /assets/img/og/how-small-is-too-small.jpg
+series: thermal-hadr
+series_part: 3
 ---
 
 *Technical note, the third in a series on thermal drone detection for disaster response, after [Finding People in the Heat]({{ '/2026/12/finding-people-in-the-heat/' | relative_url }}) and [Pixels to Coordinates]({{ '/2026/12/pixels-to-coordinates/' | relative_url }}). It asks which people a fine-tuned detector misses, and why. All results come from the test set used in the first article.*

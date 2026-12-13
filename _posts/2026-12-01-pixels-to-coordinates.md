@@ -7,6 +7,8 @@ excerpt: "A detector that finds a person in a drone image is only half the job. 
 kicker: "Search & rescue"
 thumbnail: /assets/img/thumbs/pixels-to-coordinates.svg
 image: /assets/img/og/pixels-to-coordinates.jpg
+series: thermal-hadr
+series_part: 2
 ---
 
 *Technical note. A follow-up to [Finding People in the Heat]({{ '/2026/12/finding-people-in-the-heat/' | relative_url }}): how to convert a detection in a drone image into a ground position, and how large the error is likely to be. The numbers come from a simulation whose code is included.*

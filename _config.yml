@@ -11,6 +11,7 @@ github_username: PPonetwothree
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 permalink: /:year/:month/:title/
 show_excerpts: true
@@ -25,6 +26,20 @@ defaults:
       path: ""
     values:
       image: /assets/img/og/site.jpg
+
+# Email newsletter: put your Buttondown username here to show a signup form under each article.
+newsletter:
+  buttondown: ""
+
+# Comments via giscus (GitHub Discussions). Fill category_id from https://giscus.app to switch them on.
+giscus:
+  repo: PPonetwothree/PPonetwothree.github.io
+  repo_id: R_kgDOWByuqw
+  category: Announcements
+  category_id: ""
+
+sass:
+  style: compressed
 
 twitter:
   card: summary_large_image

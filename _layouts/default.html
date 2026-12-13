@@ -3,7 +3,7 @@
 
   {%- include head.html -%}
 
-  <body>
+  <body id="top">
 
     {%- include header.html -%}
 
@@ -13,7 +13,10 @@
 
     {%- include footer.html -%}
 
+    <a class="to-top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12z"/></svg></a>
+
     <script src="{{ "/assets/js/search.js" | relative_url }}" defer></script>
+    <script src="{{ "/assets/js/reader.js" | relative_url }}" defer></script>
 
   </body>
 

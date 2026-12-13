@@ -12,7 +12,7 @@ layout: default
       <p class="mag-dek">{{ lead.excerpt | strip_html | truncatewords: 42 }}</p>
       <p class="mag-by"><b>{{ lead.author | default: site.author }}</b> · {{ lead.date | date: "%-d %B %Y" }} · {{ lead.content | number_of_words | divided_by: 220 | plus: 1 }} min read</p>
     </div>
-    <a class="mag-art mag-lead-art" href="{{ lead.url | relative_url }}" tabindex="-1" aria-hidden="true">{% if lead.thumbnail %}<img src="{{ lead.thumbnail | relative_url }}" alt="" width="640" height="400">{% endif %}</a>
+    <a class="mag-art mag-lead-art" href="{{ lead.url | relative_url }}" tabindex="-1" aria-hidden="true">{% if lead.thumbnail %}<img src="{{ lead.thumbnail | relative_url }}" alt="" width="640" height="400" fetchpriority="high">{% endif %}</a>
   </div>
 </section>
 

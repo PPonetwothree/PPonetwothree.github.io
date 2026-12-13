@@ -1,0 +1,5 @@
+# Article series. Add `series: <key>` and `series_part: <n>` to a post's front matter.
+thermal-hadr:
+  title: "Thermal drones for disaster response"
+pakistan-from-orbit:
+  title: "Pakistan from orbit"

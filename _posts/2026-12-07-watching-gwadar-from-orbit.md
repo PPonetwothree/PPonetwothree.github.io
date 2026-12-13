@@ -7,6 +7,8 @@ excerpt: "Two years of free 10-metre Sentinel-2 imagery over Gwadar, Pakistan's 
 kicker: "GEOINT"
 thumbnail: /assets/img/thumbs/watching-gwadar-from-orbit.svg
 image: /assets/img/og/watching-gwadar-from-orbit.jpg
+series: pakistan-from-orbit
+series_part: 1
 ---
 
 *Self-learning research paper on open-source geospatial intelligence (GEOINT). The code, processed data and an intelligence-style report are on [GitHub](https://github.com/PPonetwothree/gis_pak/tree/main/infrastructure-assessment), and the typeset version is available as a [PDF]({{ '/assets/pdf/gwadar_geoint_paper.pdf' | relative_url }}). It picks up the port at the end of [Borrowed Roads, Contested Sovereignty]({% post_url 2026-03-11-borrowed-roads-contested-sovereignty %}) and asks what can be seen of it from space. **Everything here comes from free imagery and published reporting. It is a training exercise, not an official assessment.***
