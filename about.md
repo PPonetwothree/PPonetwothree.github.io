@@ -2,6 +2,8 @@
 layout: default
 title: About
 permalink: /about/
+image: /assets/img/og/about.jpg
+description: "Aadi Singh: a business-analytics student building China influence indices, satellite-imagery studies, campaign simulators, b-school calculators and pixel-art games with heart."
 ---
 
 <article class="about">

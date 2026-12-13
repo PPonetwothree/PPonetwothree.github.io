@@ -6,6 +6,7 @@ tags: [critical-infrastructure, sensor-fusion, simulation, human-in-the-loop, vi
 excerpt: "Perimeter sensors fire all the time, and almost never because of an intruder. VIPER is a simulated command-and-control console that fuses sensors with transparent rules, keeps every response decision with a human, and shows its working. In three simulated hours of ordinary activity it raised 14 high-severity alerts, and four of them had no intruder behind them."
 kicker: "Infrastructure"
 thumbnail: /assets/img/thumbs/a-sensor-firing-is-not-a-threat.svg
+image: /assets/img/og/a-sensor-firing-is-not-a-threat.jpg
 ---
 
 *Project note on VIPER (Vigilant Infrastructure Protection & Emergency Response), an engineering demonstrator built with Python (FastAPI) and plain JavaScript. The code, documentation and test suite are on [GitHub](https://github.com/PPonetwothree/viperconcept). **Everything in it is simulated**: no hardware is connected, no real facility is modelled, and nothing has been tested in the field. Device specifications come from manufacturers' datasheets or are marked as estimates; all prices are estimates. Every number below comes from the simulator, run on a laptop.*

@@ -5,6 +5,7 @@ tags: [intelligence, security, ukraine, israel, india, strategy]
 excerpt: "Intelligence reduces uncertainty, and sharing multiplies it into power. But sharing runs on trust, and when trust frays, allies go blind. Lessons from Ukraine, 7 October, counter-ISIS operations and India."
 kicker: "Intelligence"
 thumbnail: /assets/img/thumbs/the-currency-of-trust.svg
+image: /assets/img/og/the-currency-of-trust.jpg
 ---
 
 *How intelligence gathering and information sharing shape the outcomes of contemporary conflicts. Written as a course assignment.*

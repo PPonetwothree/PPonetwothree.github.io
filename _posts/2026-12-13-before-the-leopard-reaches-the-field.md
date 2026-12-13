@@ -5,6 +5,7 @@ tags: [human-wildlife-conflict, computer-vision, edge-ai, early-warning, leopard
 excerpt: "Villages on forest edges learn about leopards too late, by word of mouth. This is a design and feasibility note for an early warning system: infrared cameras, a YOLO detector on an edge computer, and WhatsApp and SMS alerts that keep escalating until a person answers. The verdict is that a 3–5 camera pilot is feasible for about ₹2.7–4.6 lakh, and that the hard parts are night-time accuracy, power, and people."
 kicker: "Field tech"
 thumbnail: /assets/img/thumbs/before-the-leopard-reaches-the-field.svg
+image: /assets/img/og/before-the-leopard-reaches-the-field.jpg
 ---
 
 *Design note. This is a proposed system and a desk-based feasibility assessment. **No hardware has been built or tested in the field.** Feasibility scores are my own judgements; every price is an indicative retail range checked in December 2026, not a quotation.*

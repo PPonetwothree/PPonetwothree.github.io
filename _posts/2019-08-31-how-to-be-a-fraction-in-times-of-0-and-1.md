@@ -5,6 +5,7 @@ tags: [politics, india, musings]
 excerpt: "A layman’s approach on analysing politics in the current extremum."
 kicker: "Musings"
 thumbnail: /assets/img/thumbs/how-to-be-a-fraction-in-times-of-0-and-1.svg
+image: /assets/img/og/how-to-be-a-fraction-in-times-of-0-and-1.jpg
 ---
 
 *A layman’s approach on analysing politics in the current extremum.*

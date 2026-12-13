@@ -6,6 +6,7 @@ tags: [cancer, game-design, accessibility, privacy, health]
 excerpt: "A cozy pixel-art world where nothing is required: you can explore, rest, learn a little about cancer, or write privately, and skipping anything costs you nothing. The design rules behind it, the clinical gate on its educational content, and why it is still a preview."
 kicker: "Health & games"
 thumbnail: /assets/img/thumbs/project-hope.svg
+image: /assets/img/og/project-hope.jpg
 ---
 
 *Project note on PROJECT HOPE, a browser game built with Phaser, React and TypeScript. You can [play the preview in your browser](https://pponetwothree.github.io/project-hope/): it needs no account, and nothing you do in it leaves your device. The code, design documents and test suite are on [GitHub](https://github.com/PPonetwothree/project-hope). This is a preview build: its educational content has not been reviewed by a clinician, and the game is not medical advice, a medical device or therapy.*

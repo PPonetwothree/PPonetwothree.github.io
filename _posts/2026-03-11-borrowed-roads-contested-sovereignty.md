@@ -5,6 +5,7 @@ tags: [china, geopolitics, belt-and-road, development, south-asia]
 excerpt: "How Belt and Road countries balance economic benefits against strategic risks, and whether 'debt trap diplomacy' is a genuine concern or a geopolitical narrative."
 kicker: "Geopolitics"
 thumbnail: /assets/img/thumbs/borrowed-roads-contested-sovereignty.svg
+image: /assets/img/og/borrowed-roads-contested-sovereignty.jpg
 ---
 
 *How Belt and Road countries balance economic benefits against strategic risks, and whether "debt trap diplomacy" is a genuine concern or a geopolitical narrative. Written for a course in International Relations.*

@@ -20,7 +20,17 @@ header_pages:
   - tags.md
   - about.md
 
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/og/site.jpg
+
+twitter:
+  card: summary_large_image
+
 exclude:
+  - scripts/
   - README.md
   - Gemfile
   - Gemfile.lock

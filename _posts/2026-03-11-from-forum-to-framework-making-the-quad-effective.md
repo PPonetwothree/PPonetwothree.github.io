@@ -5,6 +5,7 @@ tags: [quad, indo-pacific, maritime-security, india, institutions]
 excerpt: "The Quad has outputs and political will, but no treaty, no secretariat and no standing machinery. How to make it more effective in upholding a rules-based order, without breaking what makes it work."
 kicker: "Indo-Pacific"
 thumbnail: /assets/img/thumbs/from-forum-to-framework-making-the-quad-effective.svg
+image: /assets/img/og/from-forum-to-framework-making-the-quad-effective.jpg
 ---
 
 *How to make the Quad more effective in upholding a rules-based order in the Indo-Pacific. Written for a course on Maritime Strategy and Security.*

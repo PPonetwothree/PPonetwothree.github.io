@@ -5,6 +5,7 @@ tags: [india, terrorism, counter-terrorism, law, security]
 excerpt: "The threat landscape, the legal framework from TADA to UAPA and the BNS, and what reform should look like. The choice is not between security and liberty, but between short-term gains from overbroad laws and a durable approach that keeps its legitimacy."
 kicker: "Security & law"
 thumbnail: /assets/img/thumbs/counter-terrorism-policy-in-india.svg
+image: /assets/img/og/counter-terrorism-policy-in-india.jpg
 ---
 
 *A comprehensive analysis of the threat landscape, legal frameworks and policy recommendations. Written for a course on Terrorism and Counter-Terrorism.*
