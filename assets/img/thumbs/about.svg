@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9a36b"/><stop offset="1" stop-color="#f4d9a8"/></linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#sky)"/>
+  <circle cx="500" cy="120" r="46" fill="#f4d9a8"/>
+  <!-- far range -->
+  <path d="M0 300 L110 190 L190 260 L300 150 L390 240 L470 180 L640 300 V480 H0Z" fill="#8a9e8c" opacity=".7"/>
+  <!-- main peak -->
+  <path d="M60 480 L330 90 L600 480Z" fill="#1f3b4d"/>
+  <path d="M330 90 L600 480 L420 480Z" fill="#2f6b7a"/>
+  <path d="M330 90 L290 148 L316 140 L332 158 L352 136 L372 150Z" fill="#fbf8f2"/>
+  <!-- flag at the summit -->
+  <line x1="330" y1="90" x2="330" y2="44" stroke="#141414" stroke-width="3"/>
+  <path d="M330 46 L364 56 L330 66Z" fill="#c4361b"/>
+  <!-- climber on the ridge -->
+  <g transform="translate(372 176)" fill="#141414"><circle cx="0" cy="-22" r="6"/><path d="M-5 -15 L6 -15 L8 4 L-4 4Z"/><path d="M-4 4 L-10 18 M6 4 L10 18" stroke="#141414" stroke-width="4"/><rect x="-11" y="-14" width="8" height="14" rx="2" fill="#c9803f"/><line x1="8" y1="-10" x2="18" y2="16" stroke="#141414" stroke-width="2"/></g>
+  <!-- foothills and road -->
+  <path d="M0 400 Q160 360 320 392 T640 380 V480 H0Z" fill="#e3b06a"/>
+  <path d="M-10 470 C120 440 200 420 300 424 S470 410 650 396" stroke="#141414" stroke-width="26" fill="none"/>
+  <path d="M-10 470 C120 440 200 420 300 424 S470 410 650 396" stroke="#f4d9a8" stroke-width="2.5" fill="none" stroke-dasharray="16 14"/>
+  <!-- small car on the road -->
+  <g transform="translate(180 418) rotate(-6)">
+    <path d="M-34 0 L-30 -14 Q-26 -22 -14 -22 L12 -22 Q22 -22 28 -12 L36 -10 Q40 -8 40 0Z" fill="#c4361b"/>
+    <path d="M-22 -14 L-18 -20 H-4 V-14Z M2 -14 V-20 H12 Q18 -20 22 -14Z" fill="#9cc3c9"/>
+    <circle cx="-20" cy="2" r="8" fill="#141414"/><circle cx="24" cy="2" r="8" fill="#141414"/>
+    <circle cx="-20" cy="2" r="3" fill="#cfc8bd"/><circle cx="24" cy="2" r="3" fill="#cfc8bd"/>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 ---
 ---
-@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600;700&family=Comic+Neue:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap");
 @import "minima";
 
 /* ---------- Site-wide theme: modern magazine ----------
@@ -145,6 +145,32 @@ table { font: 15px/1.45 $mag-text; display: block; overflow-x: auto; border-coll
 .mag-foot-links a { color: $mag-ink; text-decoration: none; }
 .mag-foot-links a:hover { color: $mag-red; }
 
+/* About page */
+.about-lead { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; padding: clamp(32px, 5vw, 60px) 0 clamp(20px, 3vw, 36px); }
+.about-title { font: 300 clamp(44px, 6vw, 72px)/1 $mag-display; letter-spacing: -.03em; margin: 10px 0 16px; color: $mag-ink; }
+.about-dek { font: 300 clamp(19px, 2vw, 22px)/1.45 $mag-display; color: $mag-ink; margin: 0 0 22px; max-width: 34ch; }
+.about-art { aspect-ratio: 4 / 3; }
+.about-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+.about-links .mag-pill { color: $mag-ink; text-decoration: none; font-size: 15px; }
+.about-links .mag-pill:hover { background: $mag-ink; color: $mag-bg; }
+.about-body { padding-bottom: clamp(28px, 4vw, 48px); }
+.about-body p { font-size: 19px; line-height: 1.7; margin: 0 0 1em; }
+.about-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 28px 28px; margin-bottom: clamp(36px, 5vw, 56px); }
+.about-proj { display: block; border-top: 2px solid $mag-ink; padding-top: 12px; color: $mag-ink; text-decoration: none; }
+.about-proj:visited, .about-proj:hover { color: $mag-ink; text-decoration: none; }
+.about-proj h3 { font: 500 22px/1.2 $mag-display; letter-spacing: -.01em; margin: 0 0 6px; color: inherit; }
+.about-proj h3::after { content: " \2197"; font-size: 16px; color: $mag-mute; }
+.about-proj p { font-size: 16px; line-height: 1.5; color: $mag-mute; margin: 0; }
+.about-proj:hover h3 { color: $mag-red; }
+.about-site { display: flex; justify-content: space-between; align-items: center; gap: 20px 40px; flex-wrap: wrap; }
+.about-site h2 { font: 500 28px/1.1 $mag-display; letter-spacing: -.02em; margin: 0 0 8px; }
+.about-site p { margin: 0; color: $mag-mute; max-width: 56ch; }
+.about-small { font-size: 14px; color: $mag-mute; padding: 24px 0 8px; margin: 0 auto; }
+@media (max-width: 640px) {
+  .about-lead { grid-template-columns: minmax(0, 1fr); }
+  .about-art { order: -1; }
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .mag-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -159,81 +185,6 @@ table { font: 15px/1.45 $mag-text; display: block; overflow-x: auto; border-coll
   .mag-arc { grid-template-columns: 84px minmax(0, 1fr); }
   .post-content p, .post-content li { font-size: 17.5px; }
   .site-nav { gap: 6px 16px; font-size: 15px; }
-}
-
-/* ---------- About page + homepage teaser: Web 1.0 homepage style ---------- */
-.post:has(.web1) .post-header { display: none; }
-
-.web1 {
-  --w1-bg: #000;
-  --w1-ink: #fff;
-  --w1-pink: #ff00ff;
-  --w1-cyan: #00ffff;
-  --w1-yellow: #ffff00;
-  --w1-lime: #39ff14;
-  --w1-navy: #000080;
-  --w1-grey: #c0c0c0;
-  background: var(--w1-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Ccircle cx='7' cy='9' r='1' fill='%23fff'/%3E%3Ccircle cx='31' cy='33' r='1.2' fill='%23ffff99'/%3E%3Ccircle cx='40' cy='7' r='.7' fill='%23fff'/%3E%3Ccircle cx='18' cy='41' r='.6' fill='%23aaf'/%3E%3C/svg%3E");
-  color: var(--w1-ink);
-  font-family: "Times New Roman", Times, serif;
-  font-size: 18px;
-  line-height: 1.5;
-  text-align: center;
-  padding: 0 0 22px;
-  border: 4px ridge var(--w1-grey);
-  overflow: hidden;
-}
-.web1 a { color: var(--w1-cyan); text-decoration: underline; }
-.web1 a:visited { color: #ff99ff; }
-.web1 a:hover { color: var(--w1-yellow); }
-.web1 p { margin: 10px auto; max-width: 34em; padding: 0 16px; }
-
-.w1-marquee { background: var(--w1-navy); color: var(--w1-yellow); font-family: "Comic Sans MS", "Comic Neue", cursive; font-size: 15px; padding: 5px 0; overflow: hidden; white-space: nowrap; border-bottom: 2px solid var(--w1-grey); }
-.w1-marquee span { display: inline-block; padding-left: 100%; animation: w1-marq 22s linear infinite; }
-@keyframes w1-marq { to { transform: translateX(-100%); } }
-
-.w1-title { font-family: "Times New Roman", Times, serif; font-size: clamp(2.1rem, 8vw, 3.2rem); font-style: italic; font-weight: 700; color: var(--w1-pink); text-shadow: 3px 3px 0 var(--w1-cyan); margin: 18px 12px 4px; line-height: 1.1; letter-spacing: 0; }
-.w1-sub { font-family: "Comic Sans MS", "Comic Neue", cursive; color: #ffffcc; font-size: 16px; max-width: 32em !important; }
-.w1-new { background: #ff0000; color: var(--w1-yellow); font-family: Arial, sans-serif; font-size: 11px; font-weight: 700; padding: 1px 5px; vertical-align: middle; animation: w1-blink 1.1s steps(1) infinite; }
-@keyframes w1-blink { 50% { opacity: 0; } }
-
-.w1-rainbow { border: 0; height: 5px; background: linear-gradient(90deg, red, orange, yellow, lime, cyan, blue, magenta); margin: 22px auto; max-width: 560px; width: 85%; }
-
-.w1-h { font-family: Arial, Helvetica, sans-serif; font-size: 20px; color: var(--w1-yellow); margin: 26px 12px 10px; letter-spacing: 0; }
-.w1-h::before, .w1-h::after { content: " \2605 "; color: var(--w1-pink); }
-
-.web1 table.w1-table { display: table; color: var(--w1-ink); width: calc(100% - 32px); max-width: 620px; margin: 0 auto; border: 4px ridge var(--w1-grey); border-collapse: separate; border-spacing: 3px; font-size: 16px; background: #0a0a2a; overflow: visible; }
-.web1 .w1-table tr, .web1 .w1-table tr:nth-child(even) { background: transparent; }
-.web1 .w1-table td { color: var(--w1-ink); background: #0a0a2a; font-size: 16px; border: 2px inset var(--w1-grey); padding: 7px 10px; text-align: left; vertical-align: top; }
-.web1 .w1-table td:first-child { width: 34%; font-weight: 700; }
-.web1 .w1-table tr:nth-child(even) td { background: #14143d; }
-
-.w1-links { font-family: Arial, sans-serif; font-size: 15px; }
-.w1-btn { display: inline-block; background: var(--w1-grey); color: #000 !important; text-decoration: none !important; font-family: Arial, sans-serif; font-size: 14px; font-weight: 700; border: 3px outset #eee; padding: 4px 14px; margin: 4px; }
-.w1-btn:active { border-style: inset; }
-.w1-small { font-family: Arial, sans-serif; font-size: 12px !important; color: #aaa; }
-.w1-construction { display: inline-block; background: repeating-linear-gradient(45deg, #ffcc00 0 10px, #000 10px 20px); color: #000; font-family: Arial, sans-serif; font-weight: 700; font-size: 12px; padding: 3px 0; width: 230px; max-width: 80%; }
-.w1-construction span { background: #ffcc00; padding: 1px 6px; }
-
-/* Keep the magazine's article rules from restyling the About page's retro block */
-.post-content .web1 p, .post-content .web1 li { font-size: inherit; }
-.post-content .web1 .w1-sub { font-size: 16px; }
-.post-content .web1 .w1-small { font-size: 12px; }
-.post-content .web1 h2.w1-h { font: 700 20px/1.3 Arial, Helvetica, sans-serif; color: var(--w1-yellow); margin: 26px 12px 10px; letter-spacing: 0; }
-.post-content .web1 .w1-title { font-family: "Times New Roman", Times, serif; }
-.post-content .web1 table.w1-table { margin: 0 auto; font-family: "Times New Roman", Times, serif; }
-
-/* Homepage teaser uses the same skin, smaller */
-.w1-teaser { margin: 1.6em 0 2.4em; font-size: 17px; }
-.w1-teaser .w1-title { font-size: clamp(1.8rem, 6vw, 2.5rem); margin-top: 14px; }
-
-@media (max-width: 560px) {
-  .web1 { font-size: 16px; }
-  .web1 .w1-table td:first-child { width: 40%; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .w1-marquee span { animation: none; padding-left: 0; }
-  .w1-new { animation: none; }
 }
 
 /* ---------- Clinical skin: medical research posts (wrap body in <div class="med">) ----------
