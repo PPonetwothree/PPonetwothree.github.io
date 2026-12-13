@@ -4,6 +4,8 @@ author: Aadi Singh
 date: 2026-12-12 00:00:00 +0000
 tags: [python, dimensionality-reduction, open-source, scikit-learn, convexdp]
 excerpt: "Two points can be close as the crow flies and far apart on foot. Convexity-Driven Projection finds the linear directions where those detours live, and convexdp turns it into a pip-installable, scikit-learn-style library."
+kicker: "Open source"
+thumbnail: /assets/img/thumbs/walking-around-the-wall.svg
 ---
 
 *Project note on [convexdp](https://pypi.org/project/convexdp/), a Python library I built around the Convexity-Driven Projection method of Suman Sanyal, Adlino Vital Afonso, Soumya Chanda and Yash Gautam. The code is on [GitHub](https://github.com/PPonetwothree/Convexity-Driven-Projection-repo). All figures come from synthetic data, generated with convexdp 0.2.0.*

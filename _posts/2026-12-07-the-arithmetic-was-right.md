@@ -4,6 +4,8 @@ author: Aadi Singh
 date: 2026-12-07 12:00:00 +0000
 tags: [multi-agent, llm, decision-support, d2c, kaizen]
 excerpt: "Kaizen is a team of software agents that turns a direct-to-consumer brand's scattered exports into a weekly list of decisions. Its one hard rule is that no agent writes a number: every figure comes from a recorded calculation, and a critic rejects anything else. In a stress test the critic stopped every corrupted number. Then the system gave a confident-looking wrong answer to a pricing question, with every number checked and correct."
+kicker: "AI systems"
+thumbnail: /assets/img/thumbs/the-arithmetic-was-right.svg
 ---
 
 *Project note on Kaizen, a minimum viable product built with Python, DuckDB, LangGraph and Streamlit. A read-only snapshot of its dashboard is live at [kaizenproj.netlify.app](https://kaizenproj.netlify.app); the code, tests and the scripts that reproduce every number and figure here (`experiments/`) are on [GitHub](https://github.com/PPonetwothree/kaizen). **All data is synthetic**: the brand ("Glow & Co"), its 12 products, its competitors and their annual report are invented by a generator with a fixed random seed. Every number below comes from one offline run on a laptop, with data ending on 3 November 2026 and no language-model calls.*

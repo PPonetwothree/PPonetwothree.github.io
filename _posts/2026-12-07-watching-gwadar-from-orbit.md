@@ -4,6 +4,8 @@ author: Aadi Singh
 date: 2026-12-07 12:00:00 +0000
 tags: [geoint, remote-sensing, osint, critical-infrastructure, cpec, gwadar]
 excerpt: "Two years of free 10-metre Sentinel-2 imagery over Gwadar, Pakistan's CPEC port. The port, its reclaimed land and the new international airport did not visibly change between November 2024 and November 2026. In 79 usable passes there was no large ship at the commercial wharf. Getting to those two sentences took more work on false alarms than on findings."
+kicker: "GEOINT"
+thumbnail: /assets/img/thumbs/watching-gwadar-from-orbit.svg
 ---
 
 *Self-learning research paper on open-source geospatial intelligence (GEOINT). The code, processed data and an intelligence-style report are on [GitHub](https://github.com/PPonetwothree/gis_pak/tree/main/infrastructure-assessment), and the typeset version is available as a [PDF]({{ '/assets/pdf/gwadar_geoint_paper.pdf' | relative_url }}). It picks up the port at the end of [Borrowed Roads, Contested Sovereignty]({% post_url 2026-03-11-borrowed-roads-contested-sovereignty %}) and asks what can be seen of it from space. **Everything here comes from free imagery and published reporting. It is a training exercise, not an official assessment.***

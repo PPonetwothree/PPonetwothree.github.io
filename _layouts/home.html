@@ -1,0 +1,51 @@
+---
+layout: default
+---
+{%- assign lead = site.posts.first -%}
+{%- assign lparts = lead.title | split: ": " -%}
+<section class="mag-band">
+  <div class="mag-in mag-lead">
+    <div>
+      <div class="mag-kick">{{ lead.kicker | default: "Latest" }} · Latest</div>
+      <h1 class="mag-lead-title"><a href="{{ lead.url | relative_url }}">{{ lparts[0] | escape }}</a></h1>
+      {%- if lparts.size > 1 %}<p class="mag-lead-sub">{{ lparts[1] | escape }}</p>{% endif %}
+      <p class="mag-dek">{{ lead.excerpt | strip_html | truncatewords: 42 }}</p>
+      <p class="mag-by"><b>{{ lead.author | default: site.author }}</b> · {{ lead.date | date: "%-d %B %Y" }} · {{ lead.content | number_of_words | divided_by: 220 | plus: 1 }} min read</p>
+    </div>
+    <a class="mag-art mag-lead-art" href="{{ lead.url | relative_url }}" tabindex="-1" aria-hidden="true">{% if lead.thumbnail %}<img src="{{ lead.thumbnail | relative_url }}" alt="" width="640" height="400">{% endif %}</a>
+  </div>
+</section>
+
+<section class="mag-band">
+  <div class="mag-in">
+    <div class="mag-sec"><h2>Latest</h2><a href="{{ "/archive/" | relative_url }}">All {{ site.posts.size }} articles →</a></div>
+    <div class="mag-grid">
+      {%- for post in site.posts offset: 1 limit: 9 -%}
+        {%- include card.html post=post -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{%- if site.posts.size > 10 -%}
+<section class="mag-band mag-tint">
+  <div class="mag-in">
+    <div class="mag-sec"><h2>From the archive</h2><a href="{{ "/tags/" | relative_url }}">Browse by tag →</a></div>
+    <div class="mag-list">
+      {%- for post in site.posts offset: 10 -%}
+      {%- assign parts = post.title | split: ": " -%}
+      <a class="mag-row" href="{{ post.url | relative_url }}">
+        <div class="mag-art">{% if post.thumbnail %}<img src="{{ post.thumbnail | relative_url }}" alt="" loading="lazy" width="640" height="400">{% endif %}</div>
+        <div><div class="mag-kick">{{ post.kicker }}</div><h3>{{ parts[0] | escape }}</h3><p class="mag-meta">{{ post.date | date: "%-d %b %Y" }}</p></div>
+      </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{%- endif -%}
+
+{%- if content != "" -%}
+<section class="mag-band">
+  <div class="mag-in mag-note">{{ content }}</div>
+</section>
+{%- endif -%}

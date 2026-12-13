@@ -3,6 +3,8 @@ title: "Wei Qi and the World Order"
 author: Aadi Singh
 tags: [china, geopolitics, strategy, india]
 excerpt: "Chess seeks checkmate; Wei Qi seeks the slow encirclement. What a board game can, and cannot, tell us about how China sees the world."
+kicker: "Strategy"
+thumbnail: /assets/img/thumbs/wei-qi-and-the-world-order.svg
 ---
 
 *Chess seeks checkmate. Wei Qi seeks the slow encirclement. What a board game can, and cannot, tell us about how China sees the world.*

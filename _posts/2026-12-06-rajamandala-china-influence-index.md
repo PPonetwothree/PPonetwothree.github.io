@@ -4,6 +4,8 @@ author: Aadi Singh
 date: 2026-12-06 23:00:00 +0000
 tags: [china, international-relations, geopolitics, composite-index, causal-inference, rajamandala]
 excerpt: "An open index scores every country's ties to China across eight dimensions from 2000 to 2024 and compares them like for like with the United States. Half the world now sits closer to China. Three causal designs agree that Chinese lending follows political alignment rather than buying it."
+kicker: "Research"
+thumbnail: /assets/img/thumbs/rajamandala-china-influence-index.svg
 ---
 
 *Research paper for Rajamandala, an open China Influence Index. The code is on [GitHub](https://github.com/PPonetwothree/rajamandala), the scores can be explored on the [interactive dashboard](https://pponetwothree.github.io/rajamandala/), and the typeset version with a full results appendix is available as a [PDF, 27 pages]({{ '/assets/pdf/rajamandala_paper.pdf' | relative_url }}). It extends the questions raised in [Borrowed Roads, Contested Sovereignty]({% post_url 2026-03-11-borrowed-roads-contested-sovereignty %}) with data.*

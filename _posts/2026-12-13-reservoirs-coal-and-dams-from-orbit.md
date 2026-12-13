@@ -4,6 +4,8 @@ author: Aadi Singh
 date: 2026-12-13 08:00:00 +0000
 tags: [geoint, remote-sensing, osint, critical-infrastructure, pakistan, cpec]
 excerpt: "After Gwadar, the same free 10-metre Sentinel-2 imagery went over Pakistan's two largest reservoirs, the Thar coalfield and its new railway, and two dams under construction. It is very good at how much and when: water area on every clear day, hectares of new mine, the month earthworks reached a given kilometre. It is poor at what. The hardest part was not finding change but proving that light was not the change."
+kicker: "GEOINT"
+thumbnail: /assets/img/thumbs/reservoirs-coal-and-dams-from-orbit.svg
 ---
 
 *Self-learning research on open-source geospatial intelligence (GEOINT), following on from [Watching Gwadar from Orbit]({% post_url 2026-12-07-watching-gwadar-from-orbit %}). The code, processed data and a findings note for each study are on [GitHub](https://github.com/PPonetwothree/gis_pak), and the studies are also published as an [interactive site](https://pponetwothree.github.io/gis_pak/). **Everything here comes from free imagery and published reporting. It is a training exercise, not an official assessment, and nothing was checked on the ground.***

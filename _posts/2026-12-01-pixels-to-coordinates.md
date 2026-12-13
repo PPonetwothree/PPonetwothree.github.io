@@ -4,6 +4,8 @@ author: Aadi Singh
 date: 2026-12-01 12:00:00 +0000
 tags: [hadr, drones, computer-vision, geolocation, search-and-rescue]
 excerpt: "A detector that finds a person in a drone image is only half the job. A rescue team needs a position on a map. How to turn a box in an image into coordinates on the ground, how wrong those coordinates can be, and what to do about it."
+kicker: "Search & rescue"
+thumbnail: /assets/img/thumbs/pixels-to-coordinates.svg
 ---
 
 *Technical note. A follow-up to [Finding People in the Heat]({{ '/2026/12/finding-people-in-the-heat/' | relative_url }}): how to convert a detection in a drone image into a ground position, and how large the error is likely to be. The numbers come from a simulation whose code is included.*

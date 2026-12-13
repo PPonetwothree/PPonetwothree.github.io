@@ -3,6 +3,8 @@ title: "Cheap Drones, Expensive Answers: The Cost Asymmetry in Counter-Drone Def
 author: Aadi Singh
 tags: [c-uas, drones, air-defence, defence-economics, india]
 excerpt: "A $4 million missile against a $50,000 drone looks like a losing trade. It is, but not only for the reason usually given. Why cost-exchange ratios mislead, what really constrains air defence, and how to build a layered defence that can last."
+kicker: "Defence"
+thumbnail: /assets/img/thumbs/cheap-drones-expensive-answers.svg
 ---
 
 *An analysis of the economics of defeating one-way attack drones: what each layer of defence costs per kill, why the headline cost-exchange ratio is the wrong measure, and what a sustainable counter-drone posture looks like. For the technologies themselves, see [The Future of C-UAS Technology]({{ '/2026/11/the-future-of-c-uas-technology/' | relative_url }}).*

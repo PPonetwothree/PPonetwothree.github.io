@@ -4,6 +4,8 @@ author: Aadi S.
 date: 2026-12-06 22:45:00 +0000
 tags: [cancer, sarcoma, genomics, survival-analysis, machine-learning, tcga]
 excerpt: "In 255 sarcoma patients from the TCGA PanCancer Atlas, the share of the genome altered by copy-number change predicted death and progression better than tumour subtype, mutation burden or MSI. Each standard deviation of genome alteration raised the hazard of death by 38%."
+kicker: "Health research"
+thumbnail: /assets/img/thumbs/how-much-of-the-genome-is-broken.svg
 ---
 
 <div class="med" markdown="1">

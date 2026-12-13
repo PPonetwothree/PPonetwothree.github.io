@@ -4,6 +4,8 @@ author: Aadi Singh
 date: 2026-12-06 22:00:00 +0000
 tags: [gravitational-waves, deep-learning, physics, signal-processing, ligo]
 excerpt: "Can a small neural network find black hole mergers in detector noise as well as matched filtering, the method LIGO was built on? In clean Gaussian noise the matched filter wins, as theory says it must. Add the short instrument glitches that real detectors suffer from, and a bare matched filter collapses while the networks barely notice."
+kicker: "Physics"
+thumbnail: /assets/img/thumbs/listening-for-black-holes.svg
 ---
 
 *Technical note on LIGO_01, the first project in a Physics ML series. The code, trained models and a project page are on [GitHub](https://github.com/PPonetwothree/LIGO_01). Every number below comes from a run on a laptop CPU, using simulated data.*

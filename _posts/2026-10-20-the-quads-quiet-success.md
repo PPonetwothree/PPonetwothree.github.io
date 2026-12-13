@@ -3,6 +3,8 @@ title: "The Quad's Quiet Success: Disaster Relief as Strategy"
 author: Aadi Singh
 tags: [quad, hadr, indo-pacific, india, institutions]
 excerpt: "The Quad was born in a disaster response, and disaster relief remains where it delivers most reliably. Why humanitarian assistance suits a grouping with no treaty, what it has achieved since 2022, and three practical steps to turn it into lasting capability."
+kicker: "Indo-Pacific"
+thumbnail: /assets/img/thumbs/the-quads-quiet-success.svg
 ---
 
 *How humanitarian assistance and disaster relief became the Quad's most dependable line of work, and how to build on it. A companion to [From Forum to Framework: Making the Quad Effective]({{ '/2026/03/from-forum-to-framework-making-the-quad-effective/' | relative_url }}).*

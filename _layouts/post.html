@@ -1,0 +1,53 @@
+---
+layout: default
+---
+{%- assign parts = page.title | split: ": " -%}
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <header class="post-header mag-band">
+    <div class="mag-read">
+      {%- if page.kicker %}<div class="mag-kick">{{ page.kicker }}</div>{% endif %}
+      <h1 class="post-title p-name" itemprop="name headline">{{ parts[0] | escape }}</h1>
+      {%- if parts.size > 1 %}<p class="mag-post-sub">{{ parts[1] | escape }}</p>{% endif %}
+      {%- if page.excerpt %}<p class="mag-standfirst">{{ page.excerpt | strip_html }}</p>{% endif %}
+      <p class="post-meta mag-by">
+        {%- if page.author -%}<span itemprop="author" itemscope itemtype="http://schema.org/Person"><b class="p-author h-card" itemprop="name">{{ page.author }}</b></span> · {% endif -%}
+        <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%-d %B %Y" }}</time>
+        · {{ content | number_of_words | divided_by: 220 | plus: 1 }} min read
+      </p>
+    </div>
+    {%- if page.thumbnail %}
+    <div class="mag-hero"><div class="mag-art"><img src="{{ page.thumbnail | relative_url }}" alt="" width="640" height="400"></div></div>
+    {%- endif %}
+  </header>
+
+  <div class="post-content e-content mag-band" itemprop="articleBody">
+    <div class="mag-read">
+      {{ content }}
+    </div>
+  </div>
+
+  <footer class="mag-band mag-post-foot">
+    <div class="mag-read">
+      {%- if page.tags.size > 0 -%}
+      <p class="mag-tags">{% for t in page.tags %}<a href="{{ "/tags/" | relative_url }}#{{ t | slugify }}">{{ t }}</a>{% endfor %}</p>
+      {%- endif -%}
+    </div>
+    <div class="mag-in">
+      <div class="mag-sec"><h2>Keep reading</h2><a href="{{ "/archive/" | relative_url }}">All articles →</a></div>
+      <div class="mag-grid">
+        {%- assign shown = 0 -%}
+        {%- if page.previous %}{% include card.html post=page.previous %}{% assign shown = shown | plus: 1 %}{% endif -%}
+        {%- if page.next %}{% include card.html post=page.next %}{% assign shown = shown | plus: 1 %}{% endif -%}
+        {%- for post in site.posts -%}
+          {%- if shown >= 3 %}{% break %}{% endif -%}
+          {%- if post.url != page.url and post.url != page.previous.url and post.url != page.next.url -%}
+            {%- include card.html post=post -%}{%- assign shown = shown | plus: 1 -%}
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </footer>
+
+  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+</article>

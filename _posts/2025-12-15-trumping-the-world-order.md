@@ -3,6 +3,8 @@ title: "Trumping the World Order"
 author: Aadi Singh
 tags: [geopolitics, united-states, world-order, strategy]
 excerpt: "Trump did not create a new world order, but he accelerated its arrival. A look at the contours of what is emerging: asymmetric multipolarity, weakened institutions and the age of geo-economic coercion."
+kicker: "Geopolitics"
+thumbnail: /assets/img/thumbs/trumping-the-world-order.svg
 ---
 
 *President Trump's actions have clearly upended the existing international order. What are the broad contours of the order now emerging?*

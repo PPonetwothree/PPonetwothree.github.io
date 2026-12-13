@@ -3,6 +3,8 @@ title: "How to be a fraction in times of 0 and 1?"
 author: Aadi Singh
 tags: [politics, india, musings]
 excerpt: "A layman’s approach on analysing politics in the current extremum."
+kicker: "Musings"
+thumbnail: /assets/img/thumbs/how-to-be-a-fraction-in-times-of-0-and-1.svg
 ---
 
 *A layman’s approach on analysing politics in the current extremum.*

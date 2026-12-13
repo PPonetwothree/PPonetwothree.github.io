@@ -4,6 +4,8 @@ author: Aadi Singh
 date: 2026-12-02 18:00:00 +0000
 tags: [fraud-detection, graph-neural-networks, machine-learning, data-leakage, fraulice]
 excerpt: "Graph neural networks are often presented as the natural tool for financial fraud. On two public datasets, under a strict chronological evaluation, a well-tuned tree model beat them on one and lost to them only narrowly, and only on the test set, on the other. Before any model could be compared, one dataset first had to be stopped from giving the answer away."
+kicker: "Machine learning"
+thumbnail: /assets/img/thumbs/when-the-graph-doesnt-help.svg
 ---
 
 *Technical note on FRAULICE, a project that asks whether modelling transactions as a graph actually improves fraud detection. The code is on [GitHub](https://github.com/PPonetwothree/friendly-octo-umbrella), and the full results are in the accompanying research paper ([PDF, 9 pages]({{ '/assets/pdf/fraulice_paper.pdf' | relative_url }})). Every number below comes from a logged experiment run on a laptop CPU.*

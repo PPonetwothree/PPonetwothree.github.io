@@ -3,6 +3,8 @@ title: "Finding People in the Heat: Fine-Tuning YOLO on Thermal Drone Imagery fo
 author: Aadi Singh
 tags: [hadr, computer-vision, thermal-imaging, drones, machine-learning]
 excerpt: "A reproducible study of adapting an off-the-shelf object detector to thermal drone footage for humanitarian assistance and disaster relief: dataset selection, fine-tuning, search-focused evaluation, and what the results do and do not establish."
+kicker: "Machine learning"
+thumbnail: /assets/img/thumbs/finding-people-in-the-heat.svg
 ---
 
 *Technical report. A step-by-step study of fine-tuning a small object detector to find people in thermal drone imagery, evaluated the way a search team would use it. All results come from runs whose code is included.*

@@ -1,0 +1,16 @@
+<footer class="site-footer mag-band h-card">
+  <data class="u-url" href="{{ "/" | relative_url }}"></data>
+  <div class="mag-in mag-foot">
+    <div>
+      <p class="mag-foot-title">{{ site.title | escape }}</p>
+      <p>{{ site.description | escape }}</p>
+    </div>
+    <p class="mag-foot-links">
+      <a href="{{ "/archive/" | relative_url }}">Archive</a>
+      <a href="{{ "/tags/" | relative_url }}">Tags</a>
+      <a href="{{ "/about/" | relative_url }}">About</a>
+      <a href="{{ "/feed.xml" | relative_url }}">RSS</a>
+      <a href="https://github.com/{{ site.github_username }}">GitHub</a>
+    </p>
+  </div>
+</footer>

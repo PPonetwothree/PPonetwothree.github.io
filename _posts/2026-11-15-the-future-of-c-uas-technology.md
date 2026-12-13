@@ -3,6 +3,8 @@ title: "The Future of C-UAS Technology"
 author: Aadi Singh
 tags: [defence, drones, c-uas, india, technology]
 excerpt: "Counter-UAS is moving away from separate sensors and weapons towards an adaptive system defined by its software. This piece reviews next-generation technologies, proposes the SADA framework, and argues for an indigenous, interoperable architecture for India."
+kicker: "Defence"
+thumbnail: /assets/img/thumbs/the-future-of-c-uas-technology.svg
 ---
 
 <p class="abstract"><strong>Abstract.</strong> Unmanned aerial systems (UAS) are changing how conventional military operations are organised. They now carry out reconnaissance, precision strikes and coordinated swarm attacks. This article argues that counter-UAS (C-UAS) is moving away from separate sensors and weapons. It is becoming an adaptive system defined by its software. The article reviews the limits of conventional C-UAS and assesses the next generation of technologies. These include high-energy lasers, high-power microwaves, interceptor drones and passive sensing. It also proposes the SADA framework (Sense, Analyse, Decide, Adapt) as a way to organise them. India needs an indigenous and interoperable C-UAS architecture that suits its varied operating environments.</p>

@@ -3,6 +3,8 @@ title: "The Currency of Trust: Intelligence and Information Sharing in Contempor
 author: Aadi Singh
 tags: [intelligence, security, ukraine, israel, india, strategy]
 excerpt: "Intelligence reduces uncertainty, and sharing multiplies it into power. But sharing runs on trust, and when trust frays, allies go blind. Lessons from Ukraine, 7 October, counter-ISIS operations and India."
+kicker: "Intelligence"
+thumbnail: /assets/img/thumbs/the-currency-of-trust.svg
 ---
 
 *How intelligence gathering and information sharing shape the outcomes of contemporary conflicts. Written as a course assignment.*

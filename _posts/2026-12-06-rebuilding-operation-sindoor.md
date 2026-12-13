@@ -4,6 +4,8 @@ author: Aadi Singh
 date: 2026-12-06 22:30:00 +0000
 tags: [india, pakistan, operation-sindoor, osint, simulation, wargaming, air-defence]
 excerpt: "An offline, map-based reconstruction of the May 2025 India–Pakistan crisis, built so that every time, figure and damage claim traces to a public source, and anything no source states shows as UNKNOWN. Of 55 events, 20 are corroborated outside Indian official accounts; only 6 have a stated clock time."
+kicker: "OSINT"
+thumbnail: /assets/img/thumbs/rebuilding-operation-sindoor.svg
 ---
 
 *Project note on the Operation Sindoor Multi-Domain Campaign Reconstruction Simulator, a browser application built with React, TypeScript and Leaflet. The code, data, guides and tests are on [GitHub](https://github.com/PPonetwothree/op-sndr). It is a study and teaching tool built from public accounts only. It contains no classified or leaked material, its map vectors are illustrative, and nothing in it should be read as an independent finding about what happened.*
