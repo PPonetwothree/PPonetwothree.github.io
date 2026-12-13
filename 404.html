@@ -1,0 +1,18 @@
+---
+layout: default
+title: Page not found
+permalink: /404.html
+---
+{%- capture dek %}The link may be old, or the article may have moved. Try the <a href="{{ '/archive/' | relative_url }}">archive</a>, or start from one of the latest pieces below.{% endcapture -%}
+{%- include page-head.html kicker="404" title="This page wandered off" dek=dek -%}
+
+<section class="mag-band">
+  <div class="mag-in">
+    <div class="mag-sec"><h2>Latest</h2><a href="{{ '/' | relative_url }}">Home →</a></div>
+    <div class="mag-grid">
+      {%- for post in site.posts limit: 3 -%}
+        {%- include card.html post=post -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
