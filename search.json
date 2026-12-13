@@ -1,0 +1,7 @@
+---
+layout: null
+permalink: /search.json
+---
+[{%- for post in site.posts -%}
+{"t":{{ post.title | jsonify }},"k":{{ post.kicker | default: "" | jsonify }},"u":{{ post.url | relative_url | jsonify }},"d":{{ post.date | date: "%-d %b %Y" | jsonify }},"y":{{ post.date | date: "%Y%m%d" }},"i":{{ post.thumbnail | relative_url | jsonify }},"g":{{ post.tags | jsonify }},"e":{{ post.excerpt | strip_html | normalize_whitespace | jsonify }},"c":{{ post.content | strip_html | normalize_whitespace | jsonify }}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}]
