@@ -1,7 +1,7 @@
 ---
 title: "Reading the Sun's Magnetic Weather: Do Neural Networks Forecast Flares Better?"
 author: Aadi Singh
-date: 2026-12-14 12:00:00 +0000
+date: 2026-12-14 06:00:00 +0000
 tags: [solar-flares, space-weather, deep-learning, physics, forecasting]
 excerpt: "Can a neural network that reads twelve hours of an active region's magnetic history forecast major solar flares better than logistic regression on today's numbers? On a physics-based simulator, history helps. On 331,000 real windows of SDO magnetic data, the simplest model wins, and the networks mostly learn to memorise."
 kicker: "Physics"
